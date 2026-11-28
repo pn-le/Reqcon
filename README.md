@@ -86,7 +86,7 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 ---
 
 <!-- REQCON:START -->
-**Last scan:** 2026-11-27 14:09 EST · 8 boards · 3 new · 1 removed
+**Last scan:** 2026-11-28 12:48 EST · 8 boards · 0 new · 0 removed
 
 ✅ Lila Sciences · ✅ BillionToOne · ✅ Anduril · ✅ Formlabs · ✅ STR · ⚠️ Draper · ✅ MERL (Mitsubishi Electric Research Labs) · ✅ Ubicept
 
@@ -125,7 +125,7 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 | Anduril | [Aircraft Technician UAE, Omen](https://boards.greenhouse.io/andurilindustries/jobs/5307916007?gh_jid=5307916007) | Abu Dhabi, United Arab Emirates | 2026-11-25 |
 | Anduril | [Benefits Specialist](https://boards.greenhouse.io/andurilindustries/jobs/5307188007?gh_jid=5307188007) | Costa Mesa, California, United States | 2026-11-25 |
 
-…and 140 more — see the [latest digest](reports/reqcon-2026-11-27.md).
+…and 107 more — see the [latest digest](reports/reqcon-2026-11-27.md).
 
 <details>
 <summary>All tracked postings (3496)</summary>
