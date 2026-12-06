@@ -86,7 +86,7 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 ---
 
 <!-- REQCON:START -->
-**Last scan:** 2026-12-05 13:24 EST · 8 boards · 43 new · 29 removed
+**Last scan:** 2026-12-06 13:13 EST · 8 boards · 3 new · 3 removed
 
 ✅ Lila Sciences · ✅ BillionToOne · ✅ Anduril · ✅ Formlabs · ✅ STR · ⚠️ Draper · ✅ MERL (Mitsubishi Electric Research Labs) · ✅ Ubicept
 
@@ -102,6 +102,9 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 | 🎓 MERL (Mitsubishi Electric Research Labs) | [OR0364: Internship - Vision-Language-Action Policies for Real-World Robotic Manipulation](https://www.merl.com/employment/internship-openings#OR0364) | — | 2026-12-02 |
 | 🎓 Anduril | [2027 Business Systems Engineer Intern - AES](https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007) | Costa Mesa, California, United States | 2026-11-30 |
 | 🎓 Anduril | [2027 Division Operations Intern](https://boards.greenhouse.io/andurilindustries/jobs/5312278007?gh_jid=5312278007) | Costa Mesa, California, United States | 2026-11-30 |
+| Anduril | [Senior Manufacturing Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5318031007?gh_jid=5318031007) | Hudson, New Hampshire, United States | 2026-12-06 |
+| Anduril | [Senior Manufacturing Operations Manager](https://boards.greenhouse.io/andurilindustries/jobs/5318029007?gh_jid=5318029007) | Waltham, Massachusetts, United States | 2026-12-06 |
+| Anduril | [Senior Production Manager](https://boards.greenhouse.io/andurilindustries/jobs/5318030007?gh_jid=5318030007) | Waltham, Massachusetts, United States | 2026-12-06 |
 | Anduril | [Deployment Lead, USAF](https://boards.greenhouse.io/andurilindustries/jobs/5240194007?gh_jid=5240194007) | Boston, Massachusetts, United States; Irvine, California, United States; Washington, District of Columbia, United States | 2026-12-05 |
 | Anduril | [Digital Tools Engineer, Manufacturing](https://boards.greenhouse.io/andurilindustries/jobs/5317555007?gh_jid=5317555007) | Atlanta, Georgia, United States | 2026-12-05 |
 | Anduril | [Digital Tools Engineer, Manufacturing](https://boards.greenhouse.io/andurilindustries/jobs/5317557007?gh_jid=5317557007) | Ashville, Ohio, United States | 2026-12-05 |
@@ -121,11 +124,8 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 | Anduril | [Micro-electronics Technician](https://boards.greenhouse.io/andurilindustries/jobs/5318018007?gh_jid=5318018007) | Hudson, New Hampshire, United States | 2026-12-05 |
 | Anduril | [Micro-electronics Technician - Weekend Shift ](https://boards.greenhouse.io/andurilindustries/jobs/5318019007?gh_jid=5318019007) | Hudson, New Hampshire, United States | 2026-12-05 |
 | Anduril | [Physical Security Site Lead](https://boards.greenhouse.io/andurilindustries/jobs/5316470007?gh_jid=5316470007) | Costa Mesa, California, United States; Washington, District of Columbia, United States | 2026-12-05 |
-| Anduril | [Product Sourcing Engineer, Mechanical](https://boards.greenhouse.io/andurilindustries/jobs/5303602007?gh_jid=5303602007) | Waltham, Massachusetts, United States | 2026-12-05 |
-| Anduril | [Product Sourcing Engineer, Mechanical](https://boards.greenhouse.io/andurilindustries/jobs/5317442007?gh_jid=5317442007) | Boulder, Colorado, United States | 2026-12-05 |
-| Anduril | [Product Sourcing Engineer, Optics and Infrared Materials](https://boards.greenhouse.io/andurilindustries/jobs/5303650007?gh_jid=5303650007) | Waltham, Massachusetts, United States | 2026-12-05 |
 
-…and 282 more — see the [latest digest](reports/reqcon-2026-12-05.md).
+…and 285 more — see the [latest digest](reports/reqcon-2026-12-06.md).
 
 <details>
 <summary>All tracked postings (3495)</summary>
