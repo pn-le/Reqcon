@@ -86,7 +86,7 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 ---
 
 <!-- REQCON:START -->
-**Last scan:** 2026-12-11 21:49 EST · 8 boards · 44 new · 47 removed
+**Last scan:** 2026-12-12 20:33 EST · 8 boards · 2 new · 2 removed
 
 ✅ Lila Sciences · ✅ BillionToOne · ✅ Anduril · ✅ Formlabs · ✅ STR · ⚠️ Draper · ✅ MERL (Mitsubishi Electric Research Labs) · ✅ Ubicept
 
@@ -94,10 +94,12 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 
 | Company | Role | Location | First seen |
 |---|---|---|---|
+| 🎓 MERL (Mitsubishi Electric Research Labs) | [OR0374: Internship - Robotic Manipulation and Control of Deformable Objects](https://www.merl.com/employment/internship-openings#OR0374) | — | 2026-12-12 |
 | 🎓 Formlabs | [Industrial Design Intern (Summer 2027)](https://careers.formlabs.com/job/8474744/apply/?gh_jid=8474744) | Somerville, MA | 2026-12-11 |
 | 🎓 MERL (Mitsubishi Electric Research Labs) | [CI0371: Internship - Neuromorphic Computing for Future AI](https://www.merl.com/employment/internship-openings#CI0371) | — | 2026-12-11 |
 | 🎓 Formlabs | [Marketing Events Logistics Intern (Winter/Spring 2027)](https://careers.formlabs.com/job/8439195/apply/?gh_jid=8439195) | Somerville, MA | 2026-12-10 |
 | 🎓 STR | [Project Coordinator Intern - Summer 2027](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4723974006) | Arlington, VA | 2026-12-07 |
+| MERL (Mitsubishi Electric Research Labs) | [HQ0367: Deputy Director of Operations](https://www.merl.com/employment/internship-openings#HQ0367) | — | 2026-12-12 |
 | Anduril | [Business Operations,  Anduril](https://boards.greenhouse.io/andurilindustries/jobs/5324605007?gh_jid=5324605007) | Costa Mesa, California, United States | 2026-12-11 |
 | Anduril | [Deployed Site Reliability Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5324280007?gh_jid=5324280007) | Waltham, Massachusetts, United States | 2026-12-11 |
 | Anduril | [Diagnostic and Repair Technician](https://boards.greenhouse.io/andurilindustries/jobs/5324454007?gh_jid=5324454007) | Waltham, Massachusetts, United States | 2026-12-11 |
@@ -122,10 +124,8 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 | Anduril | [Senior Talent Sourcer](https://boards.greenhouse.io/andurilindustries/jobs/5325048007?gh_jid=5325048007) | Seattle, Washington, United States | 2026-12-11 |
 | Anduril | [Senior Talent Sourcer](https://boards.greenhouse.io/andurilindustries/jobs/5325049007?gh_jid=5325049007) | Washington, District of Columbia, United States | 2026-12-11 |
 | Anduril | [Senior Talent Sourcer](https://boards.greenhouse.io/andurilindustries/jobs/5325052007?gh_jid=5325052007) | Boston, Massachusetts, United States | 2026-12-11 |
-| Anduril | [Senior TPM, Mathematical Software & Algorithms](https://boards.greenhouse.io/andurilindustries/jobs/5325064007?gh_jid=5325064007) | Huntsville, Alabama, United States | 2026-12-11 |
-| Anduril | [Site Reliability Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5324279007?gh_jid=5324279007) | Waltham, Massachusetts, United States | 2026-12-11 |
 
-…and 334 more — see the [latest digest](reports/reqcon-2026-12-11.md).
+…and 296 more — see the [latest digest](reports/reqcon-2026-12-12.md).
 
 <details>
 <summary>All tracked postings (3523)</summary>
@@ -320,7 +320,7 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 - [Strategic Account Manager](https://job-boards.greenhouse.io/billiontoone/jobs/4747912005) — Remote
 - [Vice President of Sales, Oncology](https://job-boards.greenhouse.io/billiontoone/jobs/4753269005) — United States
 
-**Anduril** (2637)
+**Anduril** (2635)
 - 🎓 [2027 Brand Marketing Intern](https://boards.greenhouse.io/andurilindustries/jobs/5261731007?gh_jid=5261731007) — Costa Mesa, California, United States
 - 🎓 [2027 Business Operations Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5271672007?gh_jid=5271672007) — Ashville, Ohio, United States; Costa Mesa, California, United States
 - 🎓 [2027 Business Operations Intern - Connected Warfare](https://boards.greenhouse.io/andurilindustries/jobs/5271826007?gh_jid=5271826007) — Costa Mesa, California, United States; Seattle, Washington, United States; Washington, District of Columbia, United States
