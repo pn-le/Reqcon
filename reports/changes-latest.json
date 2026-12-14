@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-12T20:33:03.206569-05:00",
+  "run_at": "2026-12-13T20:19:44.579475-05:00",
   "boards": [
     {
       "board_id": "lila-sciences",
@@ -20,39 +20,71 @@
     {
       "board_id": "anduril",
       "status": "ok",
-      "added": [],
+      "added": [
+        {
+          "board_id": "anduril",
+          "posting_id": "5323469007",
+          "title": "Senior Technical Program Manager",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323469007?gh_jid=5323469007",
+          "location": "Costa Mesa, California, United States",
+          "raw_updated_at": "2026-12-13T14:18:01-05:00",
+          "tags": [],
+          "first_seen": "2026-12-13"
+        }
+      ],
       "removed": [
         {
           "board_id": "anduril",
-          "posting_id": "5118980007",
-          "title": "Senior Software Engineer, Tactical Networking",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5118980007?gh_jid=5118980007",
-          "location": "Costa Mesa, California, United States",
+          "posting_id": "5200578007",
+          "title": "Contracts Manager, AIS",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5200578007?gh_jid=5200578007",
+          "location": "Reston, Virginia, United States",
           "raw_updated_at": "2026-12-11T17:32:28-05:00",
           "tags": [],
-          "first_seen": "2026-09-15"
+          "first_seen": "2026-12-10"
         },
         {
           "board_id": "anduril",
-          "posting_id": "5237960007",
-          "title": "Senior Software Engineer, Tactical Networking",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5237960007?gh_jid=5237960007",
-          "location": "Seattle, Washington, United States",
+          "posting_id": "5267453007",
+          "title": "Contracts Manager, Maritime ",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5267453007?gh_jid=5267453007",
+          "location": "Costa Mesa, California, United States",
           "raw_updated_at": "2026-12-11T17:32:28-05:00",
           "tags": [],
-          "first_seen": "2026-09-15"
+          "first_seen": "2026-10-17"
         }
       ],
       "changed": [],
-      "total_postings": 2635
+      "total_postings": 2634
     },
     {
       "board_id": "formlabs",
       "status": "ok",
-      "added": [],
+      "added": [
+        {
+          "board_id": "formlabs",
+          "posting_id": "8484119",
+          "title": "Product Champion",
+          "url": "https://careers.formlabs.com/job/8484119/apply/?gh_jid=8484119",
+          "location": "Somerville, MA",
+          "raw_updated_at": "2026-12-13T13:01:33-05:00",
+          "tags": [],
+          "first_seen": "2026-12-13"
+        },
+        {
+          "board_id": "formlabs",
+          "posting_id": "8484118",
+          "title": "Product Owner",
+          "url": "https://careers.formlabs.com/job/8484118/apply/?gh_jid=8484118",
+          "location": "Somerville, MA",
+          "raw_updated_at": "2026-12-13T12:58:53-05:00",
+          "tags": [],
+          "first_seen": "2026-12-13"
+        }
+      ],
       "removed": [],
       "changed": [],
-      "total_postings": 280
+      "total_postings": 282
     },
     {
       "board_id": "str",
@@ -70,30 +102,7 @@
     {
       "board_id": "merl",
       "status": "ok",
-      "added": [
-        {
-          "board_id": "merl",
-          "posting_id": "https://www.merl.com/employment/internship-openings#OR0374",
-          "title": "OR0374: Internship - Robotic Manipulation and Control of Deformable Objects",
-          "url": "https://www.merl.com/employment/internship-openings#OR0374",
-          "location": null,
-          "raw_updated_at": null,
-          "tags": [
-            "student-role"
-          ],
-          "first_seen": "2026-12-12"
-        },
-        {
-          "board_id": "merl",
-          "posting_id": "https://www.merl.com/employment/internship-openings#HQ0367",
-          "title": "HQ0367: Deputy Director of Operations",
-          "url": "https://www.merl.com/employment/internship-openings#HQ0367",
-          "location": null,
-          "raw_updated_at": null,
-          "tags": [],
-          "first_seen": "2026-12-12"
-        }
-      ],
+      "added": [],
       "removed": [],
       "changed": [],
       "total_postings": 40
@@ -108,7 +117,7 @@
     }
   ],
   "summary": {
-    "added": 2,
+    "added": 3,
     "removed": 2,
     "changed": 0,
     "boards_ok": 7,
