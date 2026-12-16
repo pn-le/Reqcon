@@ -86,7 +86,7 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 ---
 
 <!-- REQCON:START -->
-**Last scan:** 2026-12-15 02:01 EST · 8 boards · 44 new · 60 removed
+**Last scan:** 2026-12-15 23:30 EST · 8 boards · 56 new · 73 removed
 
 ✅ Lila Sciences · ✅ BillionToOne · ✅ Anduril · ✅ Formlabs · ✅ STR · ⚠️ Draper · ✅ MERL (Mitsubishi Electric Research Labs) · ✅ Ubicept
 
@@ -95,42 +95,42 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 | Company | Role | Location | First seen |
 |---|---|---|---|
 | 🎓 Anduril | [2027 Operational Support Specialist Intern](https://boards.greenhouse.io/andurilindustries/jobs/5291693007?gh_jid=5291693007) | Quincy, Massachusetts, United States | 2026-12-15 |
+| 🎓 Anduril | [2027 Program Manager Intern](https://boards.greenhouse.io/andurilindustries/jobs/5286702007?gh_jid=5286702007) | Honolulu, Hawaii, United States | 2026-12-15 |
 | 🎓 MERL (Mitsubishi Electric Research Labs) | [OR0374: Internship - Robotic Manipulation and Control of Deformable Objects](https://www.merl.com/employment/internship-openings#OR0374) | — | 2026-12-12 |
 | 🎓 Formlabs | [Industrial Design Intern (Summer 2027)](https://careers.formlabs.com/job/8474744/apply/?gh_jid=8474744) | Somerville, MA | 2026-12-11 |
 | 🎓 MERL (Mitsubishi Electric Research Labs) | [CI0371: Internship - Neuromorphic Computing for Future AI](https://www.merl.com/employment/internship-openings#CI0371) | — | 2026-12-11 |
 | 🎓 Formlabs | [Marketing Events Logistics Intern (Winter/Spring 2027)](https://careers.formlabs.com/job/8439195/apply/?gh_jid=8439195) | Somerville, MA | 2026-12-10 |
+| Anduril | [ Manager, Manufacturing Operations, Air Dominance and Strike](https://boards.greenhouse.io/andurilindustries/jobs/5328111007?gh_jid=5328111007) | Santa Ana, California, United States | 2026-12-15 |
+| Anduril | [Actuation Test Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5327668007?gh_jid=5327668007) | Costa Mesa, California, United States | 2026-12-15 |
 | Anduril | [Algorithm Developer, Tracking Systems](https://boards.greenhouse.io/andurilindustries/jobs/5326144007?gh_jid=5326144007) | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | 2026-12-15 |
+| Anduril | [Asset Improvement Manager, East](https://boards.greenhouse.io/andurilindustries/jobs/5293893007?gh_jid=5293893007) | Washington, District of Columbia, United States | 2026-12-15 |
+| Anduril | [Assistant Facility Security Officer](https://boards.greenhouse.io/andurilindustries/jobs/5322260007?gh_jid=5322260007) | Reston, Virginia, United States | 2026-12-15 |
+| Anduril | [Camera Test Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5327483007?gh_jid=5327483007) | Waltham, Massachusetts, United States | 2026-12-15 |
+| Anduril | [Capability Analyst](https://boards.greenhouse.io/andurilindustries/jobs/5327330007?gh_jid=5327330007) | Washington, District of Columbia, United States | 2026-12-15 |
+| Anduril | [Chief Engineer, Radar Systems](https://boards.greenhouse.io/andurilindustries/jobs/5327440007?gh_jid=5327440007) | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | 2026-12-15 |
+| Anduril | [CNC - Burn Table Technician, Maritime](https://boards.greenhouse.io/andurilindustries/jobs/5308838007?gh_jid=5308838007) | Santa Ana, California, United States | 2026-12-15 |
 | Anduril | [Computer Vision Engineer, Space Special Programs](https://boards.greenhouse.io/andurilindustries/jobs/5320698007?gh_jid=5320698007) | Chantilly, Virginia, United States | 2026-12-15 |
-| Anduril | [Deployment Operations Manager, Strategic Defense](https://boards.greenhouse.io/andurilindustries/jobs/5275515007?gh_jid=5275515007) | Washington, District of Columbia, United States | 2026-12-15 |
+| Anduril | [Customs Compliance Manager](https://boards.greenhouse.io/andurilindustries/jobs/5328043007?gh_jid=5328043007) | Costa Mesa, California, United States | 2026-12-15 |
 | Anduril | [Deputy Head of Production, Autonomous Airpower](https://boards.greenhouse.io/andurilindustries/jobs/5270581007?gh_jid=5270581007) | Ashville, Ohio, United States | 2026-12-15 |
-| Anduril | [Director, Advance Manufacturing Engineering Technology](https://boards.greenhouse.io/andurilindustries/jobs/5326111007?gh_jid=5326111007) | Costa Mesa, California, United States | 2026-12-15 |
+| Anduril | [Director, Advanced Manufacturing Engineering Technology](https://boards.greenhouse.io/andurilindustries/jobs/5326111007?gh_jid=5326111007) | Costa Mesa, California, United States | 2026-12-15 |
+| Anduril | [Director, European Communications](https://boards.greenhouse.io/andurilindustries/jobs/5327842007?gh_jid=5327842007) | London, England, United Kingdom | 2026-12-15 |
+| Anduril | [Director, European Communications](https://boards.greenhouse.io/andurilindustries/jobs/5328148007?gh_jid=5328148007) | Amsterdam, North Holland, Netherlands | 2026-12-15 |
 | Anduril | [Division Operations](https://boards.greenhouse.io/andurilindustries/jobs/5325072007?gh_jid=5325072007) | Costa Mesa, California, United States | 2026-12-15 |
 | Anduril | [Division Operations, Maneuver Dominance](https://boards.greenhouse.io/andurilindustries/jobs/4982516007?gh_jid=4982516007) | Costa Mesa, California, United States | 2026-12-15 |
 | Anduril | [Electrical Engineer, Warfighter Systems ](https://boards.greenhouse.io/andurilindustries/jobs/5326391007?gh_jid=5326391007) | Mountain View, California, United States | 2026-12-15 |
+| Anduril | [Export Operations Associate](https://boards.greenhouse.io/andurilindustries/jobs/5328045007?gh_jid=5328045007) | Ashville, Ohio, United States; Atlanta, Georgia, United States | 2026-12-15 |
 | Anduril | [Failure Analysis & Supplier Quality Engineer (Electronics/PCBA)](https://boards.greenhouse.io/andurilindustries/jobs/5326946007?gh_jid=5326946007) | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | 2026-12-15 |
-| Anduril | [Manager, System Safety Engineering](https://boards.greenhouse.io/andurilindustries/jobs/5266170007?gh_jid=5266170007) | Costa Mesa, California, United States | 2026-12-15 |
-| Anduril | [Manufacturing Engineer, Battlespace Awareness](https://boards.greenhouse.io/andurilindustries/jobs/5326950007?gh_jid=5326950007) | Fort Collins, Colorado, United States | 2026-12-15 |
-| Anduril | [Mechanical Engineering Manager, Altius](https://boards.greenhouse.io/andurilindustries/jobs/5326525007?gh_jid=5326525007) | Costa Mesa, California, United States | 2026-12-15 |
-| Anduril | [Product Sourcing Engineer, Advanced Effects Electronics](https://boards.greenhouse.io/andurilindustries/jobs/5326677007?gh_jid=5326677007) | Costa Mesa, California, United States | 2026-12-15 |
-| Anduril | [Product Support Engineer, Copperhead](https://boards.greenhouse.io/andurilindustries/jobs/5066488007?gh_jid=5066488007) | Quincy, Massachusetts, United States | 2026-12-15 |
-| Anduril | [Production Technician](https://boards.greenhouse.io/andurilindustries/jobs/5093800007?gh_jid=5093800007) | Costa Mesa, California, United States | 2026-12-15 |
-| Anduril | [Program Manager, Production Technology](https://boards.greenhouse.io/andurilindustries/jobs/5326891007?gh_jid=5326891007) | Costa Mesa, California, United States | 2026-12-15 |
-| Anduril | [Quality Engineering Specialist](https://boards.greenhouse.io/andurilindustries/jobs/5316639007?gh_jid=5316639007) | Ashville, Ohio, United States | 2026-12-15 |
-| Anduril | [Research Scientist, Path Planning ](https://boards.greenhouse.io/andurilindustries/jobs/5326542007?gh_jid=5326542007) | Broomfield, Colorado, United States | 2026-12-15 |
-| Anduril | [Senior Analyst, Proposals and Capture](https://boards.greenhouse.io/andurilindustries/jobs/5316466007?gh_jid=5316466007) | Costa Mesa, California, United States | 2026-12-15 |
-| Anduril | [Senior Electrical Engineer, Manufacturing Test](https://boards.greenhouse.io/andurilindustries/jobs/5326953007?gh_jid=5326953007) | Fort Collins, Colorado, United States | 2026-12-15 |
-| Anduril | [Senior Embedded Software Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5131161007?gh_jid=5131161007) | Fort Collins, Colorado, United States | 2026-12-15 |
-| Anduril | [Senior Legal Counsel, IP](https://boards.greenhouse.io/andurilindustries/jobs/5326019007?gh_jid=5326019007) | Costa Mesa, California, United States | 2026-12-15 |
-| Anduril | [Senior Legal Counsel, IP](https://boards.greenhouse.io/andurilindustries/jobs/5326514007?gh_jid=5326514007) | Washington, District of Columbia, United States | 2026-12-15 |
-| Anduril | [Senior Manufacturing Engineer, Radar Systems](https://boards.greenhouse.io/andurilindustries/jobs/5326948007?gh_jid=5326948007) | Fort Collins, Colorado, United States | 2026-12-15 |
-| Anduril | [Senior Manufacturing Test Engineer, Radar Systems](https://boards.greenhouse.io/andurilindustries/jobs/5326951007?gh_jid=5326951007) | Fort Collins, Colorado, United States | 2026-12-15 |
+| Anduril | [Forward Deployed Senior Technical Program Manager](https://boards.greenhouse.io/andurilindustries/jobs/5281994007?gh_jid=5281994007) | Taipei, Taiwan | 2026-12-15 |
+| Anduril | [Integration & Test Engineer, Mechanical](https://boards.greenhouse.io/andurilindustries/jobs/5322099007?gh_jid=5322099007) | Costa Mesa, California, United States | 2026-12-15 |
+| Anduril | [Integration & Test Technician](https://boards.greenhouse.io/andurilindustries/jobs/5322101007?gh_jid=5322101007) | Costa Mesa, California, United States | 2026-12-15 |
+| Anduril | [Lead Actuation Test Technician ](https://boards.greenhouse.io/andurilindustries/jobs/5299141007?gh_jid=5299141007) | Costa Mesa, California, United States | 2026-12-15 |
 
-…and 226 more — see the [latest digest](reports/reqcon-2026-12-15.md).
+…and 276 more — see the [latest digest](reports/reqcon-2026-12-15.md).
 
 <details>
-<summary>All tracked postings (3508)</summary>
+<summary>All tracked postings (3491)</summary>
 
-**Lila Sciences** (101)
+**Lila Sciences** (99)
 - 🎓 [Co-Op, Agentic Simulations for Materials Science](https://job-boards.greenhouse.io/lilasciences/jobs/4465059009) — Cambridge, MA USA; San Francisco, CA USA
 - 🎓 [Co-op, AI for Protein Design](https://job-boards.greenhouse.io/lilasciences/jobs/4480337009) — San Francisco, CA USA
 - 🎓 [Co-Op, AI Nucleic Acid Design](https://job-boards.greenhouse.io/lilasciences/jobs/4465061009) — San Francisco, CA USA
@@ -182,11 +182,11 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 - [ML Research Engineer, Performance Optimization](https://job-boards.greenhouse.io/lilasciences/jobs/4455701009) — Cambridge, MA USA; San Francisco, CA USA
 - [ML Research Scientist, Environments & Harnesses](https://job-boards.greenhouse.io/lilasciences/jobs/4462270009) — Cambridge, MA USA; London, UK; San Francisco, CA USA
 - [ML Research Scientist, Scientific Evaluations](https://job-boards.greenhouse.io/lilasciences/jobs/4472554009) — Cambridge, MA USA; London, UK; San Francisco, CA USA
+- [ML Scientist,  Multimodal Scientific Data Extraction & Understanding](https://job-boards.greenhouse.io/lilasciences/jobs/4477297009) — Cambridge, MA USA; San Francisco, CA USA
 - [ML Scientist, Retrieval & RAG for Scientific Literature](https://job-boards.greenhouse.io/lilasciences/jobs/4477299009) — Cambridge, MA USA; San Francisco, CA USA
 - [Platform Scientist I/II, Functional Materials Instrumentation](https://job-boards.greenhouse.io/lilasciences/jobs/4423504009) — Cambridge, MA USA
 - [Principal Engineer, Software (Enterprise Platform)](https://job-boards.greenhouse.io/lilasciences/jobs/4247103009) — San Francisco, CA USA
 - [Principal Machine Learning Engineer, Applied AI ](https://job-boards.greenhouse.io/lilasciences/jobs/4400744009) — Cambridge, MA USA; San Francisco, CA USA
-- [Principal Network Engineer](https://job-boards.greenhouse.io/lilasciences/jobs/4373604009) — Cambridge, MA USA
 - [Principal Software Engineer, App](https://job-boards.greenhouse.io/lilasciences/jobs/4248036009) — Cambridge, MA USA; San Francisco, CA USA
 - [Principal Software Engineer, Applied AI](https://job-boards.greenhouse.io/lilasciences/jobs/4031455009) — Cambridge, MA USA; San Francisco, CA USA
 - [Principal Software Engineer, Instrument Simulations](https://job-boards.greenhouse.io/lilasciences/jobs/4186530009) — Cambridge, MA USA
@@ -194,7 +194,6 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 - [Research Scientist / Research Engineer, Automated Safety](https://job-boards.greenhouse.io/lilasciences/jobs/4423488009) — Cambridge, MA USA; London, UK; San Francisco, CA USA
 - [Research Scientist, Computational Condensed Matter Physics](https://job-boards.greenhouse.io/lilasciences/jobs/4324886009) — Cambridge, MA USA
 - [Research Scientist, Soft Matter Simulations](https://job-boards.greenhouse.io/lilasciences/jobs/4465081009) — Cambridge, MA USA; San Francisco, CA USA
-- [Scientist II/ Senior ML Scientist,  Multimodal Scientific Data Extraction & Understanding](https://job-boards.greenhouse.io/lilasciences/jobs/4477297009) — Cambridge, MA USA; San Francisco, CA USA
 - [Scientist II/Senior Characterization Scientist,  Condensed Matter](https://job-boards.greenhouse.io/lilasciences/jobs/4246305009) — Cambridge, MA USA
 - [Scientist II/Senior Scientist, Solid-State Materials](https://job-boards.greenhouse.io/lilasciences/jobs/4271809009) — Cambridge, MA USA
 - [Senior / Principal Chemist, AI Safety](https://job-boards.greenhouse.io/lilasciences/jobs/4423500009) — Cambridge, MA USA; London, UK; San Francisco, CA USA
@@ -208,7 +207,6 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 - [Senior Manager, Scientific Discovery Capacity Planning](https://job-boards.greenhouse.io/lilasciences/jobs/4359834009) — Cambridge, MA USA
 - [Senior Manager, Scientific System of Record](https://job-boards.greenhouse.io/lilasciences/jobs/4378747009) — Cambridge, MA USA
 - [Senior Manger / Manager, EHS](https://job-boards.greenhouse.io/lilasciences/jobs/4412082009) — Cambridge, MA USA
-- [Senior ML Scientist, AI for Protein Engineering](https://job-boards.greenhouse.io/lilasciences/jobs/4392247009) — San Francisco, CA USA
 - [Senior Research Associate , Automated Chemistry](https://job-boards.greenhouse.io/lilasciences/jobs/4254693009) — Cambridge, MA USA
 - [Senior Research Associate/ Associate Scientist, Vacuum Synthesis](https://job-boards.greenhouse.io/lilasciences/jobs/4535355009) — Cambridge, MA USA
 - [Senior Research Data Engineer, Life Science](https://job-boards.greenhouse.io/lilasciences/jobs/4477310009) — San Francisco, CA USA
@@ -233,7 +231,7 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 - [Technical Recruiter, AI Research](https://job-boards.greenhouse.io/lilasciences/jobs/4423474009) — Cambridge, MA USA; San Francisco, CA USA
 - [Vice President, Head of Program Management](https://job-boards.greenhouse.io/lilasciences/jobs/4535359009) — Cambridge, MA USA
 
-**BillionToOne** (80)
+**BillionToOne** (81)
 - 🎓 [Research Associate Intern](https://job-boards.greenhouse.io/billiontoone/jobs/4747865005) — Menlo Park, CA
 - [ Development Associate, Oncology](https://job-boards.greenhouse.io/billiontoone/jobs/4761093005) — Menlo Park, CA
 - [Account Executive](https://job-boards.greenhouse.io/billiontoone/jobs/4761334005) — Jacksonville South, FL
@@ -311,11 +309,12 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 - [Senior Manager, Oncology Product Marketing](https://job-boards.greenhouse.io/billiontoone/jobs/4745804005) — Remote
 - [Senior Process Engineer, Oncology](https://job-boards.greenhouse.io/billiontoone/jobs/4738692005) — Menlo Park, CA
 - [Senior Product Manager, Oncology](https://job-boards.greenhouse.io/billiontoone/jobs/4745966005) — Menlo Park, CA
+- [Senior Software Engineer](https://job-boards.greenhouse.io/billiontoone/jobs/4764908005) — Menlo Park, CA
 - [Senior Stock Plan Administrator ](https://job-boards.greenhouse.io/billiontoone/jobs/4730826005) — Remote
 - [Strategic Account Manager](https://job-boards.greenhouse.io/billiontoone/jobs/4747912005) — Remote
 - [Vice President of Sales, Oncology](https://job-boards.greenhouse.io/billiontoone/jobs/4753269005) — United States
 
-**Anduril** (2627)
+**Anduril** (2614)
 - 🎓 [2027 Brand Marketing Intern](https://boards.greenhouse.io/andurilindustries/jobs/5261731007?gh_jid=5261731007) — Costa Mesa, California, United States
 - 🎓 [2027 Business Operations Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5271672007?gh_jid=5271672007) — Ashville, Ohio, United States; Costa Mesa, California, United States
 - 🎓 [2027 Business Operations Intern - Connected Warfare](https://boards.greenhouse.io/andurilindustries/jobs/5271826007?gh_jid=5271826007) — Costa Mesa, California, United States; Seattle, Washington, United States; Washington, District of Columbia, United States
@@ -344,10 +343,11 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 - 🎓 [2027 Product Designer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5265097007?gh_jid=5265097007) — Costa Mesa, California, United States
 - 🎓 [2027 Product Marketing Intern](https://boards.greenhouse.io/andurilindustries/jobs/5261735007?gh_jid=5261735007) — Costa Mesa, California, United States
 - 🎓 [2027 Product Sourcing Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5271285007?gh_jid=5271285007) — Costa Mesa, California, United States; Irvine, California, United States; Santa Ana, California, United States
+- 🎓 [2027 Program Manager Intern](https://boards.greenhouse.io/andurilindustries/jobs/5286702007?gh_jid=5286702007) — Honolulu, Hawaii, United States
 - 🎓 [2027 Quality & Test Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5257674007?gh_jid=5257674007) — Ashville, Ohio, United States; Costa Mesa, California, United States; Irvine, California, United States; Quonset, Rhode Island, United States; Santa Ana, California, United States
 - 🎓 [2027 Reliability Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5257682007?gh_jid=5257682007) — Costa Mesa, California, United States
 - 🎓 [2027 Software Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5148079007?gh_jid=5148079007) — Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States
-- 🎓 [2027 Supply Chain Intern](https://boards.greenhouse.io/andurilindustries/jobs/5255827007?gh_jid=5255827007) — Ashville, Ohio, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Quincy, Massachusetts, United States; Santa Ana, California, United States; Waltham, Massachusetts, United States
+- 🎓 [2027 Supply Chain Intern](https://boards.greenhouse.io/andurilindustries/jobs/5255827007?gh_jid=5255827007) — Ashville, Ohio, United States; Atlanta, Georgia, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Quincy, Massachusetts, United States; Santa Ana, California, United States; Waltham, Massachusetts, United States
 - 🎓 [2027 Systems Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5257690007?gh_jid=5257690007) — Boston, Massachusetts, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Reston, Virginia, United States; Seattle, Washington, United States
 - 🎓 [2027 Technical Program Manager Intern](https://boards.greenhouse.io/andurilindustries/jobs/5268864007?gh_jid=5268864007) — Costa Mesa, California, United States; Honolulu, Hawaii, United States; Reston, Virginia, United States; Seattle, Washington, United States; Washington, District of Columbia, United States
 - 🎓 [Fall 2027 Manufacturing Engineer Co-op](https://boards.greenhouse.io/andurilindustries/jobs/5280611007?gh_jid=5280611007) — Ashville, Ohio, United States; Quincy, Massachusetts, United States; Santa Ana, California, United States
@@ -363,6 +363,7 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 - [ FPGA Engineer, Intelligence Systems](https://boards.greenhouse.io/andurilindustries/jobs/5147059007?gh_jid=5147059007) — Reston, Virginia, United States
 - [ Head of Maintenance Repair & Overhaul](https://boards.greenhouse.io/andurilindustries/jobs/5148720007?gh_jid=5148720007) — Costa Mesa, California, United States
 - [ Low Observables Engineer, RCS](https://boards.greenhouse.io/andurilindustries/jobs/4418353007?gh_jid=4418353007) — Costa Mesa, California, United States
+- [ Manager, Manufacturing Operations, Air Dominance and Strike](https://boards.greenhouse.io/andurilindustries/jobs/5328111007?gh_jid=5328111007) — Santa Ana, California, United States
 - [ Manufacturing Engineer, Production, Sentry](https://boards.greenhouse.io/andurilindustries/jobs/5085941007?gh_jid=5085941007) — Irvine, California, United States
 - [ Manufacturing Test Engineer, Missiles](https://boards.greenhouse.io/andurilindustries/jobs/5254383007?gh_jid=5254383007) — Costa Mesa, California, United States
 - [ Manufacturing Test Engineer, Missiles](https://boards.greenhouse.io/andurilindustries/jobs/5254434007?gh_jid=5254434007) — Ashville, Ohio, United States
@@ -375,7 +376,6 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 - [ Senior Reliability Engineer, Intelligence Systems](https://boards.greenhouse.io/andurilindustries/jobs/5268453007?gh_jid=5268453007) — Reston, Virginia, United States
 - [ Senior Security Engineer, Identity](https://boards.greenhouse.io/andurilindustries/jobs/5259074007?gh_jid=5259074007) — Washington, District of Columbia, United States
 - [ Senior Supplier Quality Engineer, Composites](https://boards.greenhouse.io/andurilindustries/jobs/5134865007?gh_jid=5134865007) — Costa Mesa, California, United States
-- [ Senior System Safety Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5266274007?gh_jid=5266274007) — Costa Mesa, California, United States
 - [ Senior Technical Recruiter, Contractor Mission Systems](https://boards.greenhouse.io/andurilindustries/jobs/5014749007?gh_jid=5014749007) — Boulder, Colorado, United States; Waltham, Massachusetts, United States
 - [ Software Engineer, Discovery](https://boards.greenhouse.io/andurilindustries/jobs/5242907007?gh_jid=5242907007) — Boston, Massachusetts, United States; Costa Mesa, California, United States; Washington, District of Columbia, United States
 - [ Software Engineering Manager (ArsenalOS Deployment)](https://boards.greenhouse.io/andurilindustries/jobs/5291774007?gh_jid=5291774007) — Santa Ana, California, United States
@@ -395,7 +395,6 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 - [2027 Early Career Mechanical Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5258587007?gh_jid=5258587007) — Dublin, Dublin, Ireland
 - [2027 Early Career Quality Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5262324007?gh_jid=5262324007) — Ashville, Ohio, United States; Costa Mesa, California, United States; Irvine, California, United States; Quonset, Rhode Island, United States; Santa Ana, California, United States
 - [2027 Early Career Software Development in Test](https://boards.greenhouse.io/andurilindustries/jobs/5270953007?gh_jid=5270953007) — Dublin, Dublin, Ireland
-- [2027 Early Career Software Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5272481007?gh_jid=5272481007) — Dublin, Dublin, Ireland
 - [2027 Early Career Software Engineer ](https://boards.greenhouse.io/andurilindustries/jobs/5162263007?gh_jid=5162263007) — Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States
 - [2027 Early Career Supply Chain Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5268564007?gh_jid=5268564007) — Costa Mesa, California, United States
 - [2027 Early Career Systems Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5262340007?gh_jid=5262340007) — Boston, Massachusetts, United States; Boulder, Colorado, United States; Costa Mesa, California, United States; Foothill Ranch, California, United States; Huntsville, Alabama, United States; Reston, Virginia, United States; Seattle, Washington, United States; Washington, District of Columbia, United States
@@ -413,6 +412,7 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 - [Accounts Payable Specialist](https://boards.greenhouse.io/andurilindustries/jobs/5301127007?gh_jid=5301127007) — Amsterdam, North Holland, Netherlands
 - [Actuation and Fluid Power Systems Engineer, Aircraft](https://boards.greenhouse.io/andurilindustries/jobs/5311770007?gh_jid=5311770007) — Costa Mesa, California, United States
 - [Actuation Engineer, Air Maneuver Dominance](https://boards.greenhouse.io/andurilindustries/jobs/5217256007?gh_jid=5217256007) — Costa Mesa, California, United States
+- [Actuation Test Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5327668007?gh_jid=5327668007) — Costa Mesa, California, United States
 - [AD&S, Air Vehicle Software Systems Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5131822007?gh_jid=5131822007) — Costa Mesa, California, United States
 - [Advanced Effects -Senior Buyer](https://boards.greenhouse.io/andurilindustries/jobs/5292581007?gh_jid=5292581007) — Ashville, Ohio, United States
 - [Advanced Effects -Senior Buyer](https://boards.greenhouse.io/andurilindustries/jobs/5292582007?gh_jid=5292582007) — Costa Mesa, California, United States
@@ -435,9 +435,10 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 - [Analytics Engineer, Hardware Test](https://boards.greenhouse.io/andurilindustries/jobs/4768437007?gh_jid=4768437007) — Costa Mesa, California, United States
 - [Antenna RF Engineer, EW](https://boards.greenhouse.io/andurilindustries/jobs/5231092007?gh_jid=5231092007) — Costa Mesa, California, United States
 - [Assembly Integration and Test Engineer, Space Systems](https://boards.greenhouse.io/andurilindustries/jobs/5266880007?gh_jid=5266880007) — Costa Mesa, California, United States
+- [Asset Improvement Manager, East](https://boards.greenhouse.io/andurilindustries/jobs/5293893007?gh_jid=5293893007) — Washington, District of Columbia, United States
 - [Asset Improvement, Low Voltage Tech](https://boards.greenhouse.io/andurilindustries/jobs/5294020007?gh_jid=5294020007) — Costa Mesa, California, United States
-- [Asset Improvements Project Manager ](https://boards.greenhouse.io/andurilindustries/jobs/5280417007?gh_jid=5280417007) — Costa Mesa, California, United States
 - [Assistant Contractor Special Security Officer](https://boards.greenhouse.io/andurilindustries/jobs/5290285007?gh_jid=5290285007) — Chantilly, Virginia, United States
+- [Assistant Facility Security Officer](https://boards.greenhouse.io/andurilindustries/jobs/5322260007?gh_jid=5322260007) — Reston, Virginia, United States
 - [Associate Director, Business Development - Tactical Recon and Strike (International)](https://boards.greenhouse.io/andurilindustries/jobs/5298951007?gh_jid=5298951007) — Washington, District of Columbia, United States
 - [Associate Director, Business Development, Federal Civilian Counter-UAS](https://boards.greenhouse.io/andurilindustries/jobs/5176542007?gh_jid=5176542007) — Washington, District of Columbia, United States
 - [Associate Director, Business Development, Federal Civilian Counter-UAS](https://boards.greenhouse.io/andurilindustries/jobs/5178152007?gh_jid=5178152007) — Costa Mesa, California, United States
@@ -450,7 +451,6 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 - [Associate Workplace Manager](https://boards.greenhouse.io/andurilindustries/jobs/5265105007?gh_jid=5265105007) — Costa Mesa, California, United States
 - [Associate Workplace Manager](https://boards.greenhouse.io/andurilindustries/jobs/5314974007?gh_jid=5314974007) — Boulder, Colorado, United States; Broomfield, Colorado, United States
 - [Automation & Torque Tooling Technician](https://boards.greenhouse.io/andurilindustries/jobs/5227022007?gh_jid=5227022007) — Costa Mesa, California, United States
-- [Automation Engineer, General](https://boards.greenhouse.io/andurilindustries/jobs/5239028007?gh_jid=5239028007) — Costa Mesa, California, United States
 - [Automation Engineer, Manufacturing Automation](https://boards.greenhouse.io/andurilindustries/jobs/5234628007?gh_jid=5234628007) — Costa Mesa, California, United States
 - [Autonomous Flight Test Engineer, Rotorcraft](https://boards.greenhouse.io/andurilindustries/jobs/5206291007?gh_jid=5206291007) — Costa Mesa, California, United States
 - [Autonomous Senior Flight Test Engineer,  Rotorcraft ](https://boards.greenhouse.io/andurilindustries/jobs/5189391007?gh_jid=5189391007) — Costa Mesa, California, United States
@@ -473,9 +473,7 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 - [Business Operations Lead](https://boards.greenhouse.io/andurilindustries/jobs/4951325007?gh_jid=4951325007) — Costa Mesa, California, United States
 - [Business Operations Lead - Technical Projects](https://boards.greenhouse.io/andurilindustries/jobs/5117374007?gh_jid=5117374007) — Costa Mesa, California, United States
 - [Business Operations,  Anduril](https://boards.greenhouse.io/andurilindustries/jobs/5324605007?gh_jid=5324605007) — Costa Mesa, California, United States
-- [Buyer](https://boards.greenhouse.io/andurilindustries/jobs/5312922007?gh_jid=5312922007) — Costa Mesa, California, United States
 - [Buyer ](https://boards.greenhouse.io/andurilindustries/jobs/5300640007?gh_jid=5300640007) — Hudson, New Hampshire, United States
-- [Buyer - Altius 600](https://boards.greenhouse.io/andurilindustries/jobs/5302018007?gh_jid=5302018007) — Atlanta, Georgia, United States
 - [Buyer - Space, Secure Communications, and Sentry ](https://boards.greenhouse.io/andurilindustries/jobs/5252055007?gh_jid=5252055007) — Costa Mesa, California, United States
 - [Buyer, Advanced Effects](https://boards.greenhouse.io/andurilindustries/jobs/5219013007?gh_jid=5219013007) — Costa Mesa, California, United States
 - [Buyer, Connected Warfare](https://boards.greenhouse.io/andurilindustries/jobs/5308901007?gh_jid=5308901007) — Costa Mesa, California, United States
@@ -490,6 +488,8 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 - [CAD Administrator](https://boards.greenhouse.io/andurilindustries/jobs/5256524007?gh_jid=5256524007) — Mountain View, California, United States
 - [CAD Drafter](https://boards.greenhouse.io/andurilindustries/jobs/5247471007?gh_jid=5247471007) — Costa Mesa, California, United States
 - [CAD Systems Architect](https://boards.greenhouse.io/andurilindustries/jobs/5262845007?gh_jid=5262845007) — Costa Mesa, California, United States
+- [Camera Test Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5327483007?gh_jid=5327483007) — Waltham, Massachusetts, United States
+- [Capability Analyst](https://boards.greenhouse.io/andurilindustries/jobs/5327330007?gh_jid=5327330007) — Washington, District of Columbia, United States
 - [Certifying Maintenance Technician (Airframe and Engine) ](https://boards.greenhouse.io/andurilindustries/jobs/5321260007?gh_jid=5321260007) — Llanbedr, Wales, United Kingdom; London, England, United Kingdom
 - [Certifying Maintenance Technician (Avionics and GCS) ](https://boards.greenhouse.io/andurilindustries/jobs/5307928007?gh_jid=5307928007) — Llanbedr, Wales, United Kingdom; London, England, United Kingdom
 - [Change Enablement Program Manager](https://boards.greenhouse.io/andurilindustries/jobs/5084937007?gh_jid=5084937007) — Costa Mesa, California, United States
@@ -511,6 +511,7 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 - [Chief Engineer, Launcher Systems](https://boards.greenhouse.io/andurilindustries/jobs/5307006007?gh_jid=5307006007) — Costa Mesa, California, United States
 - [Chief Engineer, Navy Airpower](https://boards.greenhouse.io/andurilindustries/jobs/5172083007?gh_jid=5172083007) — Costa Mesa, California, United States
 - [Chief Engineer, Radar Systems](https://boards.greenhouse.io/andurilindustries/jobs/5312958007?gh_jid=5312958007) — Costa Mesa, California, United States
+- [Chief Engineer, Radar Systems](https://boards.greenhouse.io/andurilindustries/jobs/5327440007?gh_jid=5327440007) — Broomfield, Colorado, United States; Fort Collins, Colorado, United States
 - [Chief Engineer, USMC, Air Defense](https://boards.greenhouse.io/andurilindustries/jobs/5284445007?gh_jid=5284445007) — Huntsville, Alabama, United States; Irvine, California, United States; Seattle, Washington, United States; Washington, District of Columbia, United States
 - [Chief Engineers, Advanced Aircraft Programs](https://boards.greenhouse.io/andurilindustries/jobs/5087403007?gh_jid=5087403007) — Costa Mesa, California, United States
 - [Chief Integration Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5287645007?gh_jid=5287645007) — McHenry, Mississippi, United States
@@ -518,6 +519,7 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 - [Classified Cloud & Platform Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5269017007?gh_jid=5269017007) — Costa Mesa, California, United States
 - [Classified Cloud & Platform Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5271233007?gh_jid=5271233007) — Washington, District of Columbia, United States
 - [Classified Systems Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5267122007?gh_jid=5267122007) — Costa Mesa, California, United States
+- [CNC - Burn Table Technician, Maritime](https://boards.greenhouse.io/andurilindustries/jobs/5308838007?gh_jid=5308838007) — Santa Ana, California, United States
 - [CNC Operator/Programmer](https://boards.greenhouse.io/andurilindustries/jobs/5272848007?gh_jid=5272848007) — Morrisville, North Carolina, United States
 - [Cognitive Systems Lead](https://boards.greenhouse.io/andurilindustries/jobs/5268882007?gh_jid=5268882007) — Santa Ana, California, United States
 - [Commercial HVAC/R & Mechanical Systems Technician, Maritime](https://boards.greenhouse.io/andurilindustries/jobs/5166928007?gh_jid=5166928007) — Santa Ana, California, United States
@@ -533,10 +535,8 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 - [Configuration Management Specialist](https://boards.greenhouse.io/andurilindustries/jobs/5263876007?gh_jid=5263876007) — Sydney, New South Wales, Australia
 - [Configuration Manager](https://boards.greenhouse.io/andurilindustries/jobs/5197650007?gh_jid=5197650007) — Dublin, Dublin, Ireland
 - [Configuration Manager](https://boards.greenhouse.io/andurilindustries/jobs/5273057007?gh_jid=5273057007) — Hudson, New Hampshire, United States
-- [Configuration Manager ](https://boards.greenhouse.io/andurilindustries/jobs/5187511007?gh_jid=5187511007) — Costa Mesa, California, United States
-- [Configuration Manager ](https://boards.greenhouse.io/andurilindustries/jobs/5188290007?gh_jid=5188290007) — Ashville, Ohio, United States
 
-_…truncated at 400 rows (3508 total)._
+_…truncated at 400 rows (3491 total)._
 
 </details>
 <!-- REQCON:END -->
