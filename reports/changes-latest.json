@@ -1,61 +1,24 @@
 {
-  "run_at": "2026-12-18T10:56:25.234557-05:00",
+  "run_at": "2026-12-19T10:09:44.736629-05:00",
   "boards": [
     {
       "board_id": "lila-sciences",
       "status": "ok",
-      "added": [
-        {
-          "board_id": "lila-sciences",
-          "posting_id": "4548664009",
-          "title": "Sr. Manager, People Strategy",
-          "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4548664009",
-          "location": "Cambridge, MA USA",
-          "raw_updated_at": "2026-12-17T15:15:33-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        }
-      ],
+      "added": [],
       "removed": [
         {
           "board_id": "lila-sciences",
-          "posting_id": "4465059009",
-          "title": "Co-Op, Agentic Simulations for Materials Science",
-          "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4465059009",
+          "posting_id": "4302917009",
+          "title": "Staff Machine Learning Engineer, Applied AI",
+          "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4302917009",
           "location": "Cambridge, MA USA; San Francisco, CA USA",
-          "raw_updated_at": "2026-12-07T17:02:24-05:00",
-          "tags": [
-            "student-role"
-          ],
-          "first_seen": "2026-10-27"
-        },
-        {
-          "board_id": "lila-sciences",
-          "posting_id": "4469152009",
-          "title": "Co-Op, AI-Driven Equation Discovery",
-          "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4469152009",
-          "location": "Cambridge, MA USA; San Francisco, CA USA",
-          "raw_updated_at": "2026-12-07T17:02:24-05:00",
-          "tags": [
-            "student-role"
-          ],
-          "first_seen": "2026-10-31"
-        },
-        {
-          "board_id": "lila-sciences",
-          "posting_id": "4480337009",
-          "title": "Co-op, AI for Protein Design",
-          "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4480337009",
-          "location": "San Francisco, CA USA",
-          "raw_updated_at": "2026-12-07T17:02:24-05:00",
-          "tags": [
-            "student-role"
-          ],
-          "first_seen": "2026-11-07"
+          "raw_updated_at": "2026-12-09T14:50:55-05:00",
+          "tags": [],
+          "first_seen": "2026-07-17"
         }
       ],
       "changed": [],
-      "total_postings": 95
+      "total_postings": 94
     },
     {
       "board_id": "billiontoone",
@@ -63,49 +26,41 @@
       "added": [
         {
           "board_id": "billiontoone",
-          "posting_id": "4765550005",
-          "title": "Prenatal Account Executive",
-          "url": "https://job-boards.greenhouse.io/billiontoone/jobs/4765550005",
-          "location": "Lakeland, FL",
-          "raw_updated_at": "2026-12-17T14:50:20-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "billiontoone",
-          "posting_id": "4765470005",
-          "title": "Senior Bioinformatics Engineer, Oncology ",
-          "url": "https://job-boards.greenhouse.io/billiontoone/jobs/4765470005",
-          "location": "Menlo Park, CA",
-          "raw_updated_at": "2026-12-17T12:46:22-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        }
-      ],
-      "removed": [
-        {
-          "board_id": "billiontoone",
-          "posting_id": "4747912005",
+          "posting_id": "4766076005",
           "title": "Strategic Account Manager",
-          "url": "https://job-boards.greenhouse.io/billiontoone/jobs/4747912005",
-          "location": "Remote",
-          "raw_updated_at": "2026-12-16T13:18:19-05:00",
+          "url": "https://job-boards.greenhouse.io/billiontoone/jobs/4766076005",
+          "location": "Denver, CO",
+          "raw_updated_at": "2026-12-18T18:23:49-05:00",
           "tags": [],
-          "first_seen": "2026-10-27"
-        },
-        {
-          "board_id": "billiontoone",
-          "posting_id": "4758147005",
-          "title": "Clinical Genomics Scientist, Prenatal (Part-Time Contractor)",
-          "url": "https://job-boards.greenhouse.io/billiontoone/jobs/4758147005",
-          "location": "Remote",
-          "raw_updated_at": "2026-11-23T19:18:44-05:00",
-          "tags": [],
-          "first_seen": "2026-11-24"
+          "first_seen": "2026-12-19"
         }
       ],
-      "changed": [],
-      "total_postings": 76
+      "removed": [],
+      "changed": [
+        {
+          "previous": {
+            "board_id": "billiontoone",
+            "posting_id": "4748932005",
+            "title": "Oncology Regional Sales Manager, Gulf Coast",
+            "url": "https://job-boards.greenhouse.io/billiontoone/jobs/4748932005",
+            "location": "Alabama, Arkansas, Georgia, Kentucky, Tennessee",
+            "raw_updated_at": "2026-11-11T17:59:43-05:00",
+            "tags": [],
+            "first_seen": "2026-11-12"
+          },
+          "current": {
+            "board_id": "billiontoone",
+            "posting_id": "4748932005",
+            "title": "Oncology Regional Sales Manager, Gulf Coast",
+            "url": "https://job-boards.greenhouse.io/billiontoone/jobs/4748932005",
+            "location": "Louisiana, Arkansas, Oklahoma, Missouri",
+            "raw_updated_at": "2026-12-18T13:39:33-05:00",
+            "tags": [],
+            "first_seen": "2026-11-12"
+          }
+        }
+      ],
+      "total_postings": 77
     },
     {
       "board_id": "anduril",
@@ -113,303 +68,545 @@
       "added": [
         {
           "board_id": "anduril",
-          "posting_id": "5272481007",
-          "title": "2027 Early Career Software Engineer",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5272481007?gh_jid=5272481007",
-          "location": "Dublin, Dublin, Ireland",
-          "raw_updated_at": "2026-12-18T09:49:13-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5327739007",
-          "title": "Associate People Business Partner",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5327739007?gh_jid=5327739007",
-          "location": "Sydney, New South Wales, Australia",
-          "raw_updated_at": "2026-12-17T11:52:15-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5330155007",
-          "title": "Associate Systems Security Engineer, Program Protection",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5330155007?gh_jid=5330155007",
-          "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-17T14:42:20-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5330135007",
-          "title": "Buyer",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5330135007?gh_jid=5330135007",
-          "location": "Atlanta, Georgia, United States",
-          "raw_updated_at": "2026-12-17T14:21:27-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5326492007",
-          "title": "Commercial Manager",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5326492007?gh_jid=5326492007",
-          "location": "London, England, United Kingdom",
-          "raw_updated_at": "2026-12-18T06:44:47-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5316251007",
-          "title": "Component Manufacturing Process Engineer",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5316251007?gh_jid=5316251007",
-          "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-17T13:26:40-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5319187007",
-          "title": "Contracts Process Lead",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5319187007?gh_jid=5319187007",
-          "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-17T16:33:22-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5306883007",
-          "title": "Diagnostic and Repair Technician",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5306883007?gh_jid=5306883007",
-          "location": "Waltham, Massachusetts, United States",
-          "raw_updated_at": "2026-12-17T14:09:24-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5301292007",
-          "title": "Director, Government Affairs",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5301292007?gh_jid=5301292007",
-          "location": "London, England, United Kingdom",
-          "raw_updated_at": "2026-12-17T18:41:29-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5330555007",
-          "title": "Director of Compensation Partners",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5330555007?gh_jid=5330555007",
-          "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-17T16:29:19-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5330556007",
-          "title": "Director of Compensation Partners",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5330556007?gh_jid=5330556007",
-          "location": "Boston, Massachusetts, United States",
-          "raw_updated_at": "2026-12-17T16:29:55-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5330553007",
-          "title": "Director of Compensation Partners",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5330553007?gh_jid=5330553007",
-          "location": "Washington, District of Columbia, United States",
-          "raw_updated_at": "2026-12-17T16:29:22-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5330587007",
-          "title": "Financial Accountant",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5330587007?gh_jid=5330587007",
-          "location": "Sydney, New South Wales, Australia",
-          "raw_updated_at": "2026-12-18T00:21:00-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5330842007",
-          "title": "Global Trade Operations Regional Manager, APAC",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5330842007?gh_jid=5330842007",
-          "location": "Sydney, New South Wales, Australia",
-          "raw_updated_at": "2026-12-17T22:47:42-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5290034007",
-          "title": "Global Train and Advise Lead, Japan",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5290034007?gh_jid=5290034007",
-          "location": "Tokyo, Japan",
-          "raw_updated_at": "2026-12-17T13:42:30-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5200144007",
-          "title": "Head of Production, Energetic Products",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5200144007?gh_jid=5200144007",
-          "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-17T19:37:20-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5330268007",
-          "title": "Legal Counsel, Construction",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5330268007?gh_jid=5330268007",
+          "posting_id": "5331273007",
+          "title": "Certified TEMPEST, Secure Communications",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5331273007?gh_jid=5331273007",
           "location": "Ashville, Ohio, United States",
-          "raw_updated_at": "2026-12-17T14:17:58-05:00",
+          "raw_updated_at": "2026-12-18T14:17:32-05:00",
           "tags": [],
-          "first_seen": "2026-12-18"
+          "first_seen": "2026-12-19"
         },
         {
           "board_id": "anduril",
-          "posting_id": "5329482007",
-          "title": "Legal Counsel, Construction",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329482007?gh_jid=5329482007",
+          "posting_id": "5155022007",
+          "title": "Chief Engineer, EW",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5155022007?gh_jid=5155022007",
           "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-17T14:17:54-05:00",
+          "raw_updated_at": "2026-12-18T16:58:55-05:00",
           "tags": [],
-          "first_seen": "2026-12-18"
+          "first_seen": "2026-12-19"
         },
         {
           "board_id": "anduril",
-          "posting_id": "5330265007",
-          "title": "Legal Counsel, Construction",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5330265007?gh_jid=5330265007",
+          "posting_id": "5331743007",
+          "title": "Director of Talent Acquisition, Production Site Operations",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5331743007?gh_jid=5331743007",
+          "location": "Remote",
+          "raw_updated_at": "2026-12-18T19:31:51-05:00",
+          "tags": [],
+          "first_seen": "2026-12-19"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5331703007",
+          "title": "Director of Talent Acquisition, Production Site Operations",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5331703007?gh_jid=5331703007",
+          "location": "Costa Mesa, California, United States",
+          "raw_updated_at": "2026-12-18T19:24:04-05:00",
+          "tags": [],
+          "first_seen": "2026-12-19"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5331739007",
+          "title": "Director of Talent Acquisition, Production Site Operations",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5331739007?gh_jid=5331739007",
+          "location": "Ashville, Ohio, United States",
+          "raw_updated_at": "2026-12-18T19:25:29-05:00",
+          "tags": [],
+          "first_seen": "2026-12-19"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5331291007",
+          "title": "Electrical Engineer, Warfighter Systems",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5331291007?gh_jid=5331291007",
+          "location": "Costa Mesa, California, United States",
+          "raw_updated_at": "2026-12-18T14:41:29-05:00",
+          "tags": [],
+          "first_seen": "2026-12-19"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5331249007",
+          "title": "Export Compliance Specialist",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5331249007?gh_jid=5331249007",
           "location": "Washington, District of Columbia, United States",
-          "raw_updated_at": "2026-12-17T14:17:56-05:00",
+          "raw_updated_at": "2026-12-18T17:58:53-05:00",
           "tags": [],
-          "first_seen": "2026-12-18"
+          "first_seen": "2026-12-19"
         },
         {
           "board_id": "anduril",
-          "posting_id": "5330322007",
-          "title": "Legal Counsel, Environmental",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5330322007?gh_jid=5330322007",
+          "posting_id": "5331645007",
+          "title": "Export Compliance Specialist",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5331645007?gh_jid=5331645007",
+          "location": "Costa Mesa, California, United States",
+          "raw_updated_at": "2026-12-18T17:58:54-05:00",
+          "tags": [],
+          "first_seen": "2026-12-19"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5330726007",
+          "title": "Financial Analyst II, Production",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5330726007?gh_jid=5330726007",
+          "location": "Costa Mesa, California, United States",
+          "raw_updated_at": "2026-12-18T15:38:48-05:00",
+          "tags": [],
+          "first_seen": "2026-12-19"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5281517007",
+          "title": "Legal Counsel - Commercial Contracting",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5281517007?gh_jid=5281517007",
           "location": "Washington, District of Columbia, United States",
-          "raw_updated_at": "2026-12-17T14:27:51-05:00",
+          "raw_updated_at": "2026-12-18T14:37:03-05:00",
           "tags": [],
-          "first_seen": "2026-12-18"
+          "first_seen": "2026-12-19"
         },
         {
           "board_id": "anduril",
-          "posting_id": "5329478007",
-          "title": "Legal Counsel, Environmental",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329478007?gh_jid=5329478007",
+          "posting_id": "5331247007",
+          "title": "Manager, Test Engineering",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5331247007?gh_jid=5331247007",
           "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-17T14:16:43-05:00",
+          "raw_updated_at": "2026-12-18T18:55:38-05:00",
           "tags": [],
-          "first_seen": "2026-12-18"
+          "first_seen": "2026-12-19"
         },
         {
           "board_id": "anduril",
-          "posting_id": "5329946007",
-          "title": "Manufacturing Operations Manager",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329946007?gh_jid=5329946007",
-          "location": "Fort Collins, Colorado, United States",
-          "raw_updated_at": "2026-12-17T14:07:17-05:00",
+          "posting_id": "5331550007",
+          "title": "Manufacturing Security Site Specialist",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5331550007?gh_jid=5331550007",
+          "location": "McHenry, Mississippi, United States",
+          "raw_updated_at": "2026-12-18T18:47:24-05:00",
           "tags": [],
-          "first_seen": "2026-12-18"
+          "first_seen": "2026-12-19"
         },
         {
           "board_id": "anduril",
-          "posting_id": "5326941007",
-          "title": "Manufacturing Test Engineer - Product & Integration Test",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5326941007?gh_jid=5326941007",
+          "posting_id": "5324501007",
+          "title": "Master Production Scheduler ",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5324501007?gh_jid=5324501007",
           "location": "Quonset, Rhode Island, United States",
-          "raw_updated_at": "2026-12-17T13:15:37-05:00",
+          "raw_updated_at": "2026-12-18T11:29:36-05:00",
           "tags": [],
-          "first_seen": "2026-12-18"
+          "first_seen": "2026-12-19"
         },
         {
           "board_id": "anduril",
-          "posting_id": "5270362007",
-          "title": "Materials Associate",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5270362007?gh_jid=5270362007",
+          "posting_id": "5330494007",
+          "title": "OT Field Operator, Second Shift",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5330494007?gh_jid=5330494007",
+          "location": "Costa Mesa, California, United States",
+          "raw_updated_at": "2026-12-18T11:39:17-05:00",
+          "tags": [],
+          "first_seen": "2026-12-19"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5331573007",
+          "title": "Production Application Engineering",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5331573007?gh_jid=5331573007",
           "location": "Quonset, Rhode Island, United States",
-          "raw_updated_at": "2026-12-17T13:26:10-05:00",
+          "raw_updated_at": "2026-12-18T16:51:33-05:00",
           "tags": [],
-          "first_seen": "2026-12-18"
+          "first_seen": "2026-12-19"
         },
         {
           "board_id": "anduril",
-          "posting_id": "5326074007",
-          "title": "Mission Software Engineer, C++",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5326074007?gh_jid=5326074007",
+          "posting_id": "4972456007",
+          "title": "Product Operations Technical Specialist, Air Defense",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/4972456007?gh_jid=4972456007",
+          "location": "Irvine, California, United States",
+          "raw_updated_at": "2026-12-18T11:54:52-05:00",
+          "tags": [],
+          "first_seen": "2026-12-19"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5203467007",
+          "title": "Recruiting Coordinator (Contractor)",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5203467007?gh_jid=5203467007",
+          "location": "Boston, Massachusetts, United States",
+          "raw_updated_at": "2026-12-18T16:58:33-05:00",
+          "tags": [],
+          "first_seen": "2026-12-19"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5329563007",
+          "title": "Senior Field Manufacturing Engineer, Missiles",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329563007?gh_jid=5329563007",
+          "location": "Remote",
+          "raw_updated_at": "2026-12-18T15:43:35-05:00",
+          "tags": [],
+          "first_seen": "2026-12-19"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5331607007",
+          "title": "Senior Field Manufacturing Engineer, Missiles",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5331607007?gh_jid=5331607007",
+          "location": "Ashville, Ohio, United States; McHenry, Mississippi, United States; Remote",
+          "raw_updated_at": "2026-12-18T17:25:19-05:00",
+          "tags": [],
+          "first_seen": "2026-12-19"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5331505007",
+          "title": "Senior Firmware Engineer",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5331505007?gh_jid=5331505007",
+          "location": "Goleta, California, United States",
+          "raw_updated_at": "2026-12-18T16:02:04-05:00",
+          "tags": [],
+          "first_seen": "2026-12-19"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5331849007",
+          "title": "Senior Global Sourcing Manager, Castings",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5331849007?gh_jid=5331849007",
           "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-17T14:11:34-05:00",
+          "raw_updated_at": "2026-12-18T20:40:48-05:00",
           "tags": [],
-          "first_seen": "2026-12-18"
+          "first_seen": "2026-12-19"
         },
         {
           "board_id": "anduril",
-          "posting_id": "5326065007",
-          "title": "Mission Software Engineer, Missiles",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5326065007?gh_jid=5326065007",
+          "posting_id": "5331357007",
+          "title": "Senior Manager Inbound Logistics, Sentry ",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5331357007?gh_jid=5331357007",
           "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-17T14:11:45-05:00",
+          "raw_updated_at": "2026-12-18T17:11:56-05:00",
           "tags": [],
-          "first_seen": "2026-12-18"
+          "first_seen": "2026-12-19"
         },
         {
           "board_id": "anduril",
-          "posting_id": "5326088007",
-          "title": "Mission Software Engineer, Robotics ",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5326088007?gh_jid=5326088007",
+          "posting_id": "5330755007",
+          "title": "Senior Manager, Space Data Management",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5330755007?gh_jid=5330755007",
           "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-17T14:13:19-05:00",
+          "raw_updated_at": "2026-12-18T15:23:04-05:00",
           "tags": [],
-          "first_seen": "2026-12-18"
+          "first_seen": "2026-12-19"
         },
         {
           "board_id": "anduril",
-          "posting_id": "5329160007",
-          "title": "Operations Lead, ArsenalOS",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329160007?gh_jid=5329160007",
+          "posting_id": "5331591007",
+          "title": "Senior Manufacturing Engineer, NPI",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5331591007?gh_jid=5331591007",
           "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-17T17:12:18-05:00",
+          "raw_updated_at": "2026-12-18T16:58:14-05:00",
           "tags": [],
-          "first_seen": "2026-12-18"
+          "first_seen": "2026-12-19"
         },
         {
           "board_id": "anduril",
-          "posting_id": "5330591007",
-          "title": "Quality Engineer, Radar Systems",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5330591007?gh_jid=5330591007",
-          "location": "Fort Collins, Colorado, United States",
-          "raw_updated_at": "2026-12-17T17:14:13-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5330295007",
-          "title": "Senior Business Process Engineer, Business Process & Procedures",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5330295007?gh_jid=5330295007",
+          "posting_id": "5330759007",
+          "title": "Senior Occupancy Planner",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5330759007?gh_jid=5330759007",
           "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-18T10:07:30-05:00",
+          "raw_updated_at": "2026-12-18T15:18:42-05:00",
           "tags": [],
-          "first_seen": "2026-12-18"
+          "first_seen": "2026-12-19"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5295060007",
+          "title": "Senior Production Application Engineering",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5295060007?gh_jid=5295060007",
+          "location": "Atlanta, Georgia, United States",
+          "raw_updated_at": "2026-12-18T16:48:34-05:00",
+          "tags": [],
+          "first_seen": "2026-12-19"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5331872007",
+          "title": "Senior Supplier Development Enginer, Castings",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5331872007?gh_jid=5331872007",
+          "location": "Costa Mesa, California, United States",
+          "raw_updated_at": "2026-12-18T20:47:13-05:00",
+          "tags": [],
+          "first_seen": "2026-12-19"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5331832007",
+          "title": "Staff Global Sourcing Manager, International Supplier Development",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5331832007?gh_jid=5331832007",
+          "location": "Santa Ana, California, United States",
+          "raw_updated_at": "2026-12-18T20:05:06-05:00",
+          "tags": [],
+          "first_seen": "2026-12-19"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5331777007",
+          "title": "Staff Global Sourcing Manager, International Supply Chain Strategy",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5331777007?gh_jid=5331777007",
+          "location": "Santa Ana, California, United States",
+          "raw_updated_at": "2026-12-18T20:05:30-05:00",
+          "tags": [],
+          "first_seen": "2026-12-19"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5317690007",
+          "title": "Technical Hardware Director, Air Defense",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5317690007?gh_jid=5317690007",
+          "location": "Costa Mesa, California, United States",
+          "raw_updated_at": "2026-12-18T19:43:54-05:00",
+          "tags": [],
+          "first_seen": "2026-12-19"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5248371007",
+          "title": "Technical Operations Specialist, Discovery",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5248371007?gh_jid=5248371007",
+          "location": "Washington, District of Columbia, United States",
+          "raw_updated_at": "2026-12-18T16:58:27-05:00",
+          "tags": [],
+          "first_seen": "2026-12-19"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5329052007",
+          "title": "Technical Program Manager",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329052007?gh_jid=5329052007",
+          "location": "Washington, District of Columbia, United States",
+          "raw_updated_at": "2026-12-18T14:33:30-05:00",
+          "tags": [],
+          "first_seen": "2026-12-19"
+        }
+      ],
+      "removed": [
+        {
+          "board_id": "anduril",
+          "posting_id": "5093781007",
+          "title": "Staff Technical Program Manager",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5093781007?gh_jid=5093781007",
+          "location": "Costa Mesa, California, United States",
+          "raw_updated_at": "2026-12-17T18:03:21-05:00",
+          "tags": [],
+          "first_seen": "2026-12-03"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5099255007",
+          "title": "Launch Service Mission Manager, Space",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5099255007?gh_jid=5099255007",
+          "location": "Costa Mesa, California, United States",
+          "raw_updated_at": "2026-12-11T17:32:28-05:00",
+          "tags": [],
+          "first_seen": "2026-07-17"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5119948007",
+          "title": "Staff Mission Software Engineer, Undersea Reconnaissance & Strike",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5119948007?gh_jid=5119948007",
+          "location": "Quincy, Massachusetts, United States",
+          "raw_updated_at": "2026-12-11T17:32:28-05:00",
+          "tags": [],
+          "first_seen": "2026-11-20"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5161108007",
+          "title": "Mission Software Engineer, EW",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5161108007?gh_jid=5161108007",
+          "location": "Costa Mesa, California, United States",
+          "raw_updated_at": "2026-12-11T17:32:28-05:00",
+          "tags": [],
+          "first_seen": "2026-07-17"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5178534007",
+          "title": "Lead Mission Software Engineer, EW",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5178534007?gh_jid=5178534007",
+          "location": "Costa Mesa, California, United States",
+          "raw_updated_at": "2026-12-11T17:32:28-05:00",
+          "tags": [],
+          "first_seen": "2026-07-17"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5178546007",
+          "title": "Senior Mission Software Engineer, EW",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5178546007?gh_jid=5178546007",
+          "location": "Costa Mesa, California, United States",
+          "raw_updated_at": "2026-12-11T17:32:28-05:00",
+          "tags": [],
+          "first_seen": "2026-07-17"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5201924007",
+          "title": "Senior Software Engineer, Distributed Systems (Rust)",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5201924007?gh_jid=5201924007",
+          "location": "Seattle, Washington, United States",
+          "raw_updated_at": "2026-12-11T17:32:28-05:00",
+          "tags": [],
+          "first_seen": "2026-08-04"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5202000007",
+          "title": "Senior Software Engineer, Distributed Systems (Rust)",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5202000007?gh_jid=5202000007",
+          "location": "Costa Mesa, California, United States",
+          "raw_updated_at": "2026-12-11T17:32:28-05:00",
+          "tags": [],
+          "first_seen": "2026-08-04"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5213194007",
+          "title": "Business Operations Analyst, Connected Warfare",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5213194007?gh_jid=5213194007",
+          "location": "Seattle, Washington, United States",
+          "raw_updated_at": "2026-12-11T17:32:28-05:00",
+          "tags": [],
+          "first_seen": "2026-10-24"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5236411007",
+          "title": "Information Systems Security Manager, Space",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236411007?gh_jid=5236411007",
+          "location": "Costa Mesa, California, United States",
+          "raw_updated_at": "2026-12-14T18:13:01-05:00",
+          "tags": [],
+          "first_seen": "2026-09-14"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5240674007",
+          "title": "Leadership Development Designer & Facilitator (Manufacturing)",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5240674007?gh_jid=5240674007",
+          "location": "Ashville, Ohio, United States",
+          "raw_updated_at": "2026-12-14T14:59:41-05:00",
+          "tags": [],
+          "first_seen": "2026-11-06"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5256907007",
+          "title": "Engineering Lead, C-UAS Army Program",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5256907007?gh_jid=5256907007",
+          "location": "Irvine, California, United States",
+          "raw_updated_at": "2026-12-11T17:32:28-05:00",
+          "tags": [],
+          "first_seen": "2026-10-06"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5270839007",
+          "title": "2027 New Grad Information Security Engineer",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5270839007?gh_jid=5270839007",
+          "location": "Costa Mesa, California, United States",
+          "raw_updated_at": "2026-12-14T18:13:01-05:00",
+          "tags": [],
+          "first_seen": "2026-11-11"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5273710007",
+          "title": "Head of Production, Maritime",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5273710007?gh_jid=5273710007",
+          "location": "Santa Ana, California, United States",
+          "raw_updated_at": "2026-12-11T17:32:28-05:00",
+          "tags": [],
+          "first_seen": "2026-10-23"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5279214007",
+          "title": "Manufacturing Engineer",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5279214007?gh_jid=5279214007",
+          "location": "Quonset, Rhode Island, United States",
+          "raw_updated_at": "2026-12-11T17:32:28-05:00",
+          "tags": [],
+          "first_seen": "2026-12-04"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5279448007",
+          "title": "Senior Vehicle Energy Regulation Engineer",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5279448007?gh_jid=5279448007",
+          "location": "Santa Ana, California, United States",
+          "raw_updated_at": "2026-12-15T12:06:51-05:00",
+          "tags": [],
+          "first_seen": "2026-10-31"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5280134007",
+          "title": "Manufacturing Engineer, Mechanical (Dive-XL)",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5280134007?gh_jid=5280134007",
+          "location": "Quonset, Rhode Island, United States",
+          "raw_updated_at": "2026-12-11T17:32:28-05:00",
+          "tags": [],
+          "first_seen": "2026-10-31"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5280929007",
+          "title": "Senior Mechanical Engineer",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5280929007?gh_jid=5280929007",
+          "location": "Irvine, California, United States",
+          "raw_updated_at": "2026-12-11T17:32:28-05:00",
+          "tags": [],
+          "first_seen": "2026-12-03"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5286899007",
+          "title": "Senior Vehicle Power Electronics Engineer",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5286899007?gh_jid=5286899007",
+          "location": "Santa Ana, California, United States",
+          "raw_updated_at": "2026-12-15T12:06:51-05:00",
+          "tags": [],
+          "first_seen": "2026-11-06"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5309634007",
+          "title": "Chief Engineer, Core Technology Products",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5309634007?gh_jid=5309634007",
+          "location": "Costa Mesa, California, United States",
+          "raw_updated_at": "2026-12-11T17:32:28-05:00",
+          "tags": [],
+          "first_seen": "2026-11-26"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5315217007",
+          "title": "Senior Recruiter, Deployments Operations",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5315217007?gh_jid=5315217007",
+          "location": "Remote",
+          "raw_updated_at": "2026-12-11T17:32:28-05:00",
+          "tags": [],
+          "first_seen": "2026-12-08"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5324017007",
+          "title": "Systems Engineer, Ground Maneuver",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5324017007?gh_jid=5324017007",
+          "location": "Costa Mesa, California, United States",
+          "raw_updated_at": "2026-12-11T17:32:28-05:00",
+          "tags": [],
+          "first_seen": "2026-12-10"
         },
         {
           "board_id": "anduril",
@@ -420,960 +617,139 @@
           "raw_updated_at": "2026-12-17T14:53:39-05:00",
           "tags": [],
           "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5329651007",
-          "title": "Senior Circuit Design Engineer",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329651007?gh_jid=5329651007",
-          "location": "Waltham, Massachusetts, United States",
-          "raw_updated_at": "2026-12-17T14:09:08-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5330438007",
-          "title": "Senior Division Operations Lead, Maritime Capital Projects & Facilities",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5330438007?gh_jid=5330438007",
-          "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-17T15:24:38-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5329424007",
-          "title": "Senior Field Manufacturing Engineer, Missiles",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329424007?gh_jid=5329424007",
-          "location": "Costa Mesa, California, United States; Remote",
-          "raw_updated_at": "2026-12-17T11:51:50-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5329593007",
-          "title": "Senior Kitchen Operations Manager",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329593007?gh_jid=5329593007",
-          "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-17T17:15:12-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5329083007",
-          "title": "Senior Missiles Software Engineer, C++",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329083007?gh_jid=5329083007",
-          "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-17T14:11:36-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5329092007",
-          "title": "Senior Mission Software Engineer, Missiles",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329092007?gh_jid=5329092007",
-          "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-17T14:11:47-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5329100007",
-          "title": "Senior Mission Software Engineer, Robotics ",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329100007?gh_jid=5329100007",
-          "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-17T14:13:17-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5090716007",
-          "title": "Senior Production Planning Manager",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5090716007?gh_jid=5090716007",
-          "location": "Atlanta, Georgia, United States",
-          "raw_updated_at": "2026-12-17T15:13:11-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5329101007",
-          "title": "Senior Software Engineer, Tasking",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329101007?gh_jid=5329101007",
-          "location": "Seattle, Washington, United States",
-          "raw_updated_at": "2026-12-17T18:38:56-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5331131007",
-          "title": "Senior Supplier Industrialization Engineering, Mechanical, Sentry",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5331131007?gh_jid=5331131007",
-          "location": "Hurlburt Field, Florida, United States; Remote; Tampa, Florida, United States",
-          "raw_updated_at": "2026-12-18T10:39:32-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5331134007",
-          "title": "Senior Supplier Industrialization Engineering, Mechanical, Sentry",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5331134007?gh_jid=5331134007",
-          "location": "Costa Mesa, California, United States; Remote",
-          "raw_updated_at": "2026-12-18T10:39:35-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5280005007",
-          "title": "Senior Supplier Industrialization Engineering, Mechanical, Sentry",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5280005007?gh_jid=5280005007",
-          "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-18T10:20:17-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5270345007",
-          "title": "Supplier Industrialization Engineering, Electronics, Sentry",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5270345007?gh_jid=5270345007",
-          "location": "Hurlburt Field, Florida, United States; Remote; Tampa, Florida, United States",
-          "raw_updated_at": "2026-12-18T10:33:08-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5239931007",
-          "title": "Supplier Industrialization Engineering, Electronics, Sentry ",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5239931007?gh_jid=5239931007",
-          "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-18T10:33:11-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5331130007",
-          "title": "Supplier Industrialization Engineering, Electronics, Sentry ",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5331130007?gh_jid=5331130007",
-          "location": "Costa Mesa, California, United States; El Segundo, California, United States; Remote",
-          "raw_updated_at": "2026-12-18T10:33:13-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5331142007",
-          "title": "Weapons Integration Engineer ",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5331142007?gh_jid=5331142007",
-          "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-18T10:52:28-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        }
-      ],
-      "removed": [
-        {
-          "board_id": "anduril",
-          "posting_id": "5009896007",
-          "title": "Senior Business Process Engineer, Business Process & Procedures",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5009896007?gh_jid=5009896007",
-          "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-11T17:32:28-05:00",
-          "tags": [],
-          "first_seen": "2026-10-26"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5055818007",
-          "title": "Senior Supplier Industrialization Engineer, Mechanical ",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5055818007?gh_jid=5055818007",
-          "location": "Remote",
-          "raw_updated_at": "2026-12-11T17:32:28-05:00",
-          "tags": [],
-          "first_seen": "2026-07-17"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5056468007",
-          "title": "Senior Supplier Manufacturing Engineer, Mechanical ",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5056468007?gh_jid=5056468007",
-          "location": "Remote",
-          "raw_updated_at": "2026-12-11T17:32:28-05:00",
-          "tags": [],
-          "first_seen": "2026-07-17"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5067380007",
-          "title": "Senior Supply Chain Manufacturing Engineer, Mechanical",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5067380007?gh_jid=5067380007",
-          "location": "Remote",
-          "raw_updated_at": "2026-12-11T17:32:28-05:00",
-          "tags": [],
-          "first_seen": "2026-07-17"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5076626007",
-          "title": "Senior Sustainment Systems Engineer",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5076626007?gh_jid=5076626007",
-          "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-11T17:32:28-05:00",
-          "tags": [],
-          "first_seen": "2026-07-17"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5084913007",
-          "title": "Senior Supply Chain Manufacturing Engineer, Casting ",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5084913007?gh_jid=5084913007",
-          "location": "Remote",
-          "raw_updated_at": "2026-12-11T17:32:28-05:00",
-          "tags": [],
-          "first_seen": "2026-07-17"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5090414007",
-          "title": "Senior Supplier Industrialization Engineer, Composites",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5090414007?gh_jid=5090414007",
-          "location": "Remote",
-          "raw_updated_at": "2026-12-11T17:32:28-05:00",
-          "tags": [],
-          "first_seen": "2026-07-17"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5090415007",
-          "title": "Senior Supplier Industrialization Engineer, Casting ",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5090415007?gh_jid=5090415007",
-          "location": "Remote",
-          "raw_updated_at": "2026-12-11T17:32:28-05:00",
-          "tags": [],
-          "first_seen": "2026-07-17"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5130552007",
-          "title": "Mission Analytics Engineer",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5130552007?gh_jid=5130552007",
-          "location": "Irvine, California, United States",
-          "raw_updated_at": "2026-12-16T09:23:17-05:00",
-          "tags": [],
-          "first_seen": "2026-12-16"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5155253007",
-          "title": "Senior Security Engineer, Identity",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5155253007?gh_jid=5155253007",
-          "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-11T17:32:28-05:00",
-          "tags": [],
-          "first_seen": "2026-10-07"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5216720007",
-          "title": "System Engineer, ModSim, Joint Simulation Environment (JSE)",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5216720007?gh_jid=5216720007",
-          "location": "Costa Mesa, California, United States; Washington, District of Columbia, United States",
-          "raw_updated_at": "2026-12-11T17:32:28-05:00",
-          "tags": [],
-          "first_seen": "2026-08-20"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5216763007",
-          "title": "Senior System Engineer, ModSim, Joint Simulation Environment (JSE)",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5216763007?gh_jid=5216763007",
-          "location": "Costa Mesa, California, United States; Washington, District of Columbia, United States",
-          "raw_updated_at": "2026-12-11T17:32:28-05:00",
-          "tags": [],
-          "first_seen": "2026-08-20"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5219834007",
-          "title": "Senior CNC Programmer",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5219834007?gh_jid=5219834007",
-          "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-11T17:32:28-05:00",
-          "tags": [],
-          "first_seen": "2026-08-25"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5238839007",
-          "title": "Senior Finance Manager, Mission Readiness",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5238839007?gh_jid=5238839007",
-          "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-11T17:32:28-05:00",
-          "tags": [],
-          "first_seen": "2026-09-16"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5239277007",
-          "title": "Manager, Accounting",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5239277007?gh_jid=5239277007",
-          "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-11T17:32:28-05:00",
-          "tags": [],
-          "first_seen": "2026-09-16"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5249377007",
-          "title": "Senior Sustainment Engineer - (FMECA, LORA, IPS)",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5249377007?gh_jid=5249377007",
-          "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-11T17:32:28-05:00",
-          "tags": [],
-          "first_seen": "2026-09-28"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5259071007",
-          "title": "Senior Security Engineer, Identity",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5259071007?gh_jid=5259071007",
-          "location": "Seattle, Washington, United States",
-          "raw_updated_at": "2026-12-11T17:32:28-05:00",
-          "tags": [],
-          "first_seen": "2026-10-07"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5259072007",
-          "title": "Senior Security Engineer, Identity",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5259072007?gh_jid=5259072007",
-          "location": "Boston, Massachusetts, United States",
-          "raw_updated_at": "2026-12-11T17:32:28-05:00",
-          "tags": [],
-          "first_seen": "2026-10-07"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5259074007",
-          "title": " Senior Security Engineer, Identity",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5259074007?gh_jid=5259074007",
-          "location": "Washington, District of Columbia, United States",
-          "raw_updated_at": "2026-12-11T17:32:28-05:00",
-          "tags": [],
-          "first_seen": "2026-10-07"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5260016007",
-          "title": "Senior Network Engineer, Air Defense",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5260016007?gh_jid=5260016007",
-          "location": "Irvine, California, United States",
-          "raw_updated_at": "2026-12-11T17:32:28-05:00",
-          "tags": [],
-          "first_seen": "2026-10-10"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5264496007",
-          "title": "Senior Manager, Manufacturing Test (Secure Communications)",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5264496007?gh_jid=5264496007",
-          "location": "Ashville, Ohio, United States",
-          "raw_updated_at": "2026-12-14T17:54:07-05:00",
-          "tags": [],
-          "first_seen": "2026-10-13"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5268176007",
-          "title": "Staff Mechanical Product Engineer (Platform)",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5268176007?gh_jid=5268176007",
-          "location": "Sydney, New South Wales, Australia",
-          "raw_updated_at": "2026-12-11T17:32:28-05:00",
-          "tags": [],
-          "first_seen": "2026-10-19"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5279493007",
-          "title": "Senior Strategic Finance Manager, Maneuver Dominance",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5279493007?gh_jid=5279493007",
-          "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-11T17:32:28-05:00",
-          "tags": [],
-          "first_seen": "2026-11-04"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5279793007",
-          "title": "Software Engineer, ERP Applications & Development",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5279793007?gh_jid=5279793007",
-          "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-11T17:32:28-05:00",
-          "tags": [],
-          "first_seen": "2026-10-30"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5281531007",
-          "title": "Product Operations Technical Specialist, Counter Intrusion",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5281531007?gh_jid=5281531007",
-          "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-11T17:32:28-05:00",
-          "tags": [],
-          "first_seen": "2026-12-04"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5283358007",
-          "title": "Senior Product Sourcing Engineer (Electronic Focused)",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283358007?gh_jid=5283358007",
-          "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-11T17:32:28-05:00",
-          "tags": [],
-          "first_seen": "2026-11-04"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5287580007",
-          "title": "Contracts Manager",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5287580007?gh_jid=5287580007",
-          "location": "Seattle, Washington, United States",
-          "raw_updated_at": "2026-12-11T17:32:28-05:00",
-          "tags": [],
-          "first_seen": "2026-12-10"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5287995007",
-          "title": "Program Manager, Maintenance",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5287995007?gh_jid=5287995007",
-          "location": "Ashville, Ohio, United States",
-          "raw_updated_at": "2026-12-11T17:32:28-05:00",
-          "tags": [],
-          "first_seen": "2026-11-07"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5289632007",
-          "title": "2027 Industrial Equipment Maintenance Intern",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5289632007?gh_jid=5289632007",
-          "location": "Ashville, Ohio, United States",
-          "raw_updated_at": "2026-12-11T17:32:28-05:00",
-          "tags": [
-            "student-role"
-          ],
-          "first_seen": "2026-11-16"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5296341007",
-          "title": "Technical Program Manager, Security Outcomes",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5296341007?gh_jid=5296341007",
-          "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-11T17:32:28-05:00",
-          "tags": [],
-          "first_seen": "2026-11-17"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5296880007",
-          "title": "International Trade Compliance Analyst, Omen",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5296880007?gh_jid=5296880007",
-          "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-11T17:32:28-05:00",
-          "tags": [],
-          "first_seen": "2026-11-17"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5298290007",
-          "title": "Technical Program Manager, Security Outcomes",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5298290007?gh_jid=5298290007",
-          "location": "Washington, District of Columbia, United States",
-          "raw_updated_at": "2026-12-11T17:32:28-05:00",
-          "tags": [],
-          "first_seen": "2026-11-17"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5298294007",
-          "title": "Technical Program Manager, Security Outcomes",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5298294007?gh_jid=5298294007",
-          "location": "Remote",
-          "raw_updated_at": "2026-12-11T17:32:28-05:00",
-          "tags": [],
-          "first_seen": "2026-11-17"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5312922007",
-          "title": "Buyer",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5312922007?gh_jid=5312922007",
-          "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-17T09:39:39-05:00",
-          "tags": [],
-          "first_seen": "2026-12-17"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5316267007",
-          "title": "Test Site Specialist",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5316267007?gh_jid=5316267007",
-          "location": "San Clemente, California, United States",
-          "raw_updated_at": "2026-12-11T17:32:28-05:00",
-          "tags": [],
-          "first_seen": "2026-12-04"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5319086007",
-          "title": "Facilities & Capital Projects Senior Lead, Maritime",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5319086007?gh_jid=5319086007",
-          "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-11T17:32:28-05:00",
-          "tags": [],
-          "first_seen": "2026-12-08"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5320448007",
-          "title": "Quality Engineer, Radar Systems",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5320448007?gh_jid=5320448007",
-          "location": "Fort Collins, Colorado, United States",
-          "raw_updated_at": "2026-12-11T17:32:28-05:00",
-          "tags": [],
-          "first_seen": "2026-12-09"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5326935007",
-          "title": "Manufacturing Test Engineer - Product & Integration Test",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5326935007?gh_jid=5326935007",
-          "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-15T09:29:28-05:00",
-          "tags": [],
-          "first_seen": "2026-12-15"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5327483007",
-          "title": "Camera Test Engineer",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5327483007?gh_jid=5327483007",
-          "location": "Waltham, Massachusetts, United States",
-          "raw_updated_at": "2026-12-15T16:55:05-05:00",
-          "tags": [],
-          "first_seen": "2026-12-15"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5329239007",
-          "title": "Head of Operations, Software Platform ",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329239007?gh_jid=5329239007",
-          "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-17T08:51:59-05:00",
-          "tags": [],
-          "first_seen": "2026-12-17"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5329898007",
-          "title": "Head of Operations, Software Platform ",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329898007?gh_jid=5329898007",
-          "location": "Seattle, Washington, United States",
-          "raw_updated_at": "2026-12-17T08:52:02-05:00",
-          "tags": [],
-          "first_seen": "2026-12-17"
         }
       ],
       "changed": [
         {
           "previous": {
             "board_id": "anduril",
-            "posting_id": "5299141007",
-            "title": "Lead Actuation Test Technician ",
-            "url": "https://boards.greenhouse.io/andurilindustries/jobs/5299141007?gh_jid=5299141007",
-            "location": "Costa Mesa, California, United States",
-            "raw_updated_at": "2026-12-15T13:59:58-05:00",
-            "tags": [],
-            "first_seen": "2026-12-15"
-          },
-          "current": {
-            "board_id": "anduril",
-            "posting_id": "5299141007",
-            "title": "Actuation Test Technician ",
-            "url": "https://boards.greenhouse.io/andurilindustries/jobs/5299141007?gh_jid=5299141007",
-            "location": "Costa Mesa, California, United States",
-            "raw_updated_at": "2026-12-17T12:47:37-05:00",
-            "tags": [],
-            "first_seen": "2026-12-15"
-          }
-        },
-        {
-          "previous": {
-            "board_id": "anduril",
-            "posting_id": "5323788007",
-            "title": "Environmental Manager",
-            "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323788007?gh_jid=5323788007",
-            "location": "Aberdeen, Maryland, United States",
-            "raw_updated_at": "2026-12-16T14:58:10-05:00",
-            "tags": [],
-            "first_seen": "2026-12-17"
-          },
-          "current": {
-            "board_id": "anduril",
-            "posting_id": "5323788007",
-            "title": "Environmental Manager",
-            "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323788007?gh_jid=5323788007",
-            "location": "Baltimore, Maryland, United States",
-            "raw_updated_at": "2026-12-17T15:09:52-05:00",
-            "tags": [],
-            "first_seen": "2026-12-17"
-          }
-        },
-        {
-          "previous": {
-            "board_id": "anduril",
-            "posting_id": "5159578007",
-            "title": "Material Coordinator, Test Site",
-            "url": "https://boards.greenhouse.io/andurilindustries/jobs/5159578007?gh_jid=5159578007",
-            "location": "Santa Ana, California, United States",
-            "raw_updated_at": "2026-12-16T19:15:19-05:00",
-            "tags": [],
-            "first_seen": "2026-12-04"
-          },
-          "current": {
-            "board_id": "anduril",
-            "posting_id": "5159578007",
-            "title": "Material Coordinator, Test Site",
-            "url": "https://boards.greenhouse.io/andurilindustries/jobs/5159578007?gh_jid=5159578007",
-            "location": "San Clemente, California, United States",
-            "raw_updated_at": "2026-12-17T14:27:33-05:00",
-            "tags": [],
-            "first_seen": "2026-12-04"
-          }
-        },
-        {
-          "previous": {
-            "board_id": "anduril",
-            "posting_id": "5312725007",
-            "title": "Technical Operations Engineer, Andes",
-            "url": "https://boards.greenhouse.io/andurilindustries/jobs/5312725007?gh_jid=5312725007",
-            "location": "Irvine, California, United States",
+            "posting_id": "5311919007",
+            "title": "Product Data Engineer",
+            "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311919007?gh_jid=5311919007",
+            "location": "Quincy, Massachusetts, United States",
             "raw_updated_at": "2026-12-11T17:32:28-05:00",
             "tags": [],
-            "first_seen": "2026-12-02"
+            "first_seen": "2026-12-04"
           },
           "current": {
             "board_id": "anduril",
-            "posting_id": "5312725007",
-            "title": "Technical Operations Engineer",
-            "url": "https://boards.greenhouse.io/andurilindustries/jobs/5312725007?gh_jid=5312725007",
-            "location": "Irvine, California, United States",
-            "raw_updated_at": "2026-12-17T16:50:50-05:00",
+            "posting_id": "5311919007",
+            "title": "BOM Analyst ",
+            "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311919007?gh_jid=5311919007",
+            "location": "Quincy, Massachusetts, United States",
+            "raw_updated_at": "2026-12-18T20:12:29-05:00",
             "tags": [],
-            "first_seen": "2026-12-02"
+            "first_seen": "2026-12-04"
+          }
+        },
+        {
+          "previous": {
+            "board_id": "anduril",
+            "posting_id": "5295058007",
+            "title": "Product Data Engineer",
+            "url": "https://boards.greenhouse.io/andurilindustries/jobs/5295058007?gh_jid=5295058007",
+            "location": "Ashville, Ohio, United States",
+            "raw_updated_at": "2026-12-11T17:32:28-05:00",
+            "tags": [],
+            "first_seen": "2026-11-21"
+          },
+          "current": {
+            "board_id": "anduril",
+            "posting_id": "5295058007",
+            "title": "BOM Analyst ",
+            "url": "https://boards.greenhouse.io/andurilindustries/jobs/5295058007?gh_jid=5295058007",
+            "location": "Costa Mesa, California, United States",
+            "raw_updated_at": "2026-12-18T20:08:05-05:00",
+            "tags": [],
+            "first_seen": "2026-11-21"
+          }
+        },
+        {
+          "previous": {
+            "board_id": "anduril",
+            "posting_id": "5144384007",
+            "title": "Senior Mechatronics Engineer, Omen",
+            "url": "https://boards.greenhouse.io/andurilindustries/jobs/5144384007?gh_jid=5144384007",
+            "location": "Costa Mesa, California, United States",
+            "raw_updated_at": "2026-12-11T17:32:28-05:00",
+            "tags": [],
+            "first_seen": "2026-07-17"
+          },
+          "current": {
+            "board_id": "anduril",
+            "posting_id": "5144384007",
+            "title": "Senior Mechatronics Engineer, Omen",
+            "url": "https://boards.greenhouse.io/andurilindustries/jobs/5144384007?gh_jid=5144384007",
+            "location": "Boston, Massachusetts, United States",
+            "raw_updated_at": "2026-12-18T23:08:28-05:00",
+            "tags": [],
+            "first_seen": "2026-07-17"
+          }
+        },
+        {
+          "previous": {
+            "board_id": "anduril",
+            "posting_id": "5327616007",
+            "title": "Senior Test Pilot, sUAS",
+            "url": "https://boards.greenhouse.io/andurilindustries/jobs/5327616007?gh_jid=5327616007",
+            "location": "Costa Mesa, California, United States",
+            "raw_updated_at": "2026-12-16T13:24:35-05:00",
+            "tags": [],
+            "first_seen": "2026-12-15"
+          },
+          "current": {
+            "board_id": "anduril",
+            "posting_id": "5327616007",
+            "title": "sUAS Flight Test Pilot",
+            "url": "https://boards.greenhouse.io/andurilindustries/jobs/5327616007?gh_jid=5327616007",
+            "location": "Costa Mesa, California, United States",
+            "raw_updated_at": "2026-12-18T19:38:34-05:00",
+            "tags": [],
+            "first_seen": "2026-12-15"
           }
         }
       ],
-      "total_postings": 2634
+      "total_postings": 2643
     },
     {
       "board_id": "formlabs",
       "status": "ok",
-      "added": [
-        {
-          "board_id": "formlabs",
-          "posting_id": "8500576",
-          "title": "Field Application Engineer",
-          "url": "https://careers.formlabs.com/job/8500576/apply/?gh_jid=8500576",
-          "location": "Munich, Germany",
-          "raw_updated_at": "2026-12-18T08:32:11-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "formlabs",
-          "posting_id": "8500579",
-          "title": "Field Application Engineer - UK Remote",
-          "url": "https://careers.formlabs.com/job/8500579/apply/?gh_jid=8500579",
-          "location": "London, England, United Kingdom",
-          "raw_updated_at": "2026-12-18T08:37:47-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "formlabs",
-          "posting_id": "8500553",
-          "title": "Field Service Technician",
-          "url": "https://careers.formlabs.com/job/8500553/apply/?gh_jid=8500553",
-          "location": "Munich, Germany",
-          "raw_updated_at": "2026-12-18T08:15:09-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "formlabs",
-          "posting_id": "8500580",
-          "title": "Field Service Technician - UK&Ireland",
-          "url": "https://careers.formlabs.com/job/8500580/apply/?gh_jid=8500580",
-          "location": "London, England, United Kingdom",
-          "raw_updated_at": "2026-12-18T08:38:26-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "formlabs",
-          "posting_id": "8500801",
-          "title": "Manufacturing Engineer",
-          "url": "https://careers.formlabs.com/job/8500801/apply/?gh_jid=8500801",
-          "location": "Somerville, MA",
-          "raw_updated_at": "2026-12-18T09:57:09-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "formlabs",
-          "posting_id": "8500887",
-          "title": "Manufacturing Test Engineer ",
-          "url": "https://careers.formlabs.com/job/8500887/apply/?gh_jid=8500887",
-          "location": "Somerville, MA",
-          "raw_updated_at": "2026-12-18T10:12:08-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "formlabs",
-          "posting_id": "8500567",
-          "title": "Production Support Engineer",
-          "url": "https://careers.formlabs.com/job/8500567/apply/?gh_jid=8500567",
-          "location": "Munich, Germany",
-          "raw_updated_at": "2026-12-18T08:16:47-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "formlabs",
-          "posting_id": "8500582",
-          "title": "Product Support Engineer - UK Remote",
-          "url": "https://careers.formlabs.com/job/8500582/apply/?gh_jid=8500582",
-          "location": "London, England, United Kingdom",
-          "raw_updated_at": "2026-12-18T08:39:26-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "formlabs",
-          "posting_id": "8500800",
-          "title": "Senior Advanced Manufacturing Engineer",
-          "url": "https://careers.formlabs.com/job/8500800/apply/?gh_jid=8500800",
-          "location": "Somerville, MA",
-          "raw_updated_at": "2026-12-18T09:56:19-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "formlabs",
-          "posting_id": "8500575",
-          "title": "Serviceingenieur im Au\u00dfendienst - Remote (m/w/d)",
-          "url": "https://careers.formlabs.com/job/8500575/apply/?gh_jid=8500575",
-          "location": "Munich, Germany",
-          "raw_updated_at": "2026-12-18T08:31:18-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "formlabs",
-          "posting_id": "8498828",
-          "title": "Technical Sales Representative (June 2027 Start)",
-          "url": "https://careers.formlabs.com/job/8498828/apply/?gh_jid=8498828",
-          "location": "Somerville, MA",
-          "raw_updated_at": "2026-12-17T12:59:11-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        }
-      ],
+      "added": [],
       "removed": [
         {
           "board_id": "formlabs",
-          "posting_id": "8249899",
-          "title": "Manufacturing Engineer",
-          "url": "https://careers.formlabs.com/job/8249899/apply/?gh_jid=8249899",
+          "posting_id": "8360209",
+          "title": "Social Media Engineering Intern (Winter/Spring 2027)",
+          "url": "https://careers.formlabs.com/job/8360209/apply/?gh_jid=8360209",
           "location": "Somerville, MA",
           "raw_updated_at": "2026-11-12T17:21:52-05:00",
-          "tags": [],
-          "first_seen": "2026-10-03"
-        },
-        {
-          "board_id": "formlabs",
-          "posting_id": "8318822",
-          "title": "Manufacturing Test Engineer ",
-          "url": "https://careers.formlabs.com/job/8318822/apply/?gh_jid=8318822",
-          "location": "Somerville, MA",
-          "raw_updated_at": "2026-11-12T17:21:52-05:00",
-          "tags": [],
-          "first_seen": "2026-10-24"
-        },
-        {
-          "board_id": "formlabs",
-          "posting_id": "8329544",
-          "title": "Senior Advanced Manufacturing Engineer",
-          "url": "https://careers.formlabs.com/job/8329544/apply/?gh_jid=8329544",
-          "location": "Somerville, MA",
-          "raw_updated_at": "2026-11-12T17:21:52-05:00",
-          "tags": [],
-          "first_seen": "2026-10-28"
-        },
-        {
-          "board_id": "formlabs",
-          "posting_id": "8438256",
-          "title": "Technical Sales Representative (June 2027 Start)",
-          "url": "https://careers.formlabs.com/job/8438256/apply/?gh_jid=8438256",
-          "location": "Somerville, MA",
-          "raw_updated_at": "2026-12-07T12:46:51-05:00",
-          "tags": [],
-          "first_seen": "2026-12-07"
+          "tags": [
+            "student-role"
+          ],
+          "first_seen": "2026-11-10"
         }
       ],
       "changed": [],
-      "total_postings": 282
+      "total_postings": 281
     },
     {
       "board_id": "str",
       "status": "ok",
-      "added": [
-        {
-          "board_id": "str",
-          "posting_id": "4737100006",
-          "title": "Lead GPU Software Engineer",
-          "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4737100006",
-          "location": "Woburn, MA",
-          "raw_updated_at": "2026-12-17T11:25:23-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "str",
-          "posting_id": "4737097006",
-          "title": "Lead GPU Software Engineer",
-          "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4737097006",
-          "location": "Dayton, OH",
-          "raw_updated_at": "2026-12-17T11:25:19-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "str",
-          "posting_id": "4737099006",
-          "title": "Lead GPU Software Engineer",
-          "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4737099006",
-          "location": "Atlanta, GA",
-          "raw_updated_at": "2026-12-17T11:25:21-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "str",
-          "posting_id": "4716432006",
-          "title": "Senior Manager of Financial Planning & Analysis (FP&A)",
-          "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4716432006",
-          "location": "Woburn, MA",
-          "raw_updated_at": "2026-12-17T13:40:39-05:00",
-          "tags": [],
-          "first_seen": "2026-12-18"
-        }
-      ],
+      "added": [],
       "removed": [
         {
           "board_id": "str",
-          "posting_id": "4717467006",
-          "title": "Electro-Mechanical Technician Lead",
-          "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4717467006",
-          "location": "Woburn, MA ",
+          "posting_id": "4732214006",
+          "title": "Lead Mechanical Engineer ",
+          "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4732214006",
+          "location": "Atlanta, GA",
           "raw_updated_at": "2026-12-16T17:58:05-05:00",
           "tags": [],
-          "first_seen": "2026-10-01"
+          "first_seen": "2026-11-30"
         }
       ],
-      "changed": [
-        {
-          "previous": {
-            "board_id": "str",
-            "posting_id": "4727693006",
-            "title": "Principal Mission Engineer - Full Stack (Secret Clearance Required)",
-            "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4727693006",
-            "location": "Arlington, VA",
-            "raw_updated_at": "2026-12-16T17:58:05-05:00",
-            "tags": [],
-            "first_seen": "2026-11-06"
-          },
-          "current": {
-            "board_id": "str",
-            "posting_id": "4727693006",
-            "title": "Principal Mission Engineer - Full Stack (TS/SCI Clearance Required)",
-            "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4727693006",
-            "location": "Arlington, VA",
-            "raw_updated_at": "2026-12-17T14:28:03-05:00",
-            "tags": [],
-            "first_seen": "2026-11-06"
-          }
-        },
-        {
-          "previous": {
-            "board_id": "str",
-            "posting_id": "4727690006",
-            "title": "Principal Mission Engineer - Full Stack (Secret Clearance Required)",
-            "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4727690006",
-            "location": "Remote",
-            "raw_updated_at": "2026-12-16T17:58:05-05:00",
-            "tags": [],
-            "first_seen": "2026-11-06"
-          },
-          "current": {
-            "board_id": "str",
-            "posting_id": "4727690006",
-            "title": "Principal Mission Engineer - Full Stack (TS/SCI Clearance Required)",
-            "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4727690006",
-            "location": "Remote",
-            "raw_updated_at": "2026-12-17T14:27:58-05:00",
-            "tags": [],
-            "first_seen": "2026-11-06"
-          }
-        },
-        {
-          "previous": {
-            "board_id": "str",
-            "posting_id": "4727692006",
-            "title": "Principal Mission Engineer - Full Stack (Secret Clearance Required)",
-            "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4727692006",
-            "location": "San Diego, CA",
-            "raw_updated_at": "2026-12-16T17:58:05-05:00",
-            "tags": [],
-            "first_seen": "2026-11-06"
-          },
-          "current": {
-            "board_id": "str",
-            "posting_id": "4727692006",
-            "title": "Principal Mission Engineer - Full Stack (TS/SCI Clearance Required)",
-            "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4727692006",
-            "location": "San Diego, CA",
-            "raw_updated_at": "2026-12-17T14:29:10-05:00",
-            "tags": [],
-            "first_seen": "2026-11-06"
-          }
-        }
-      ],
-      "total_postings": 156
+      "changed": [],
+      "total_postings": 155
     },
     {
       "board_id": "draper",
@@ -1383,44 +759,7 @@
     {
       "board_id": "merl",
       "status": "ok",
-      "added": [
-        {
-          "board_id": "merl",
-          "posting_id": "https://www.merl.com/employment/internship-openings#CI0365",
-          "title": "CI0365: Internship - UAV Network Methodology",
-          "url": "https://www.merl.com/employment/internship-openings#CI0365",
-          "location": null,
-          "raw_updated_at": null,
-          "tags": [
-            "student-role"
-          ],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "merl",
-          "posting_id": "https://www.merl.com/employment/internship-openings#CI0368",
-          "title": "CI0368: Internship - UWB Network Design for Scalable Localization",
-          "url": "https://www.merl.com/employment/internship-openings#CI0368",
-          "location": null,
-          "raw_updated_at": null,
-          "tags": [
-            "student-role"
-          ],
-          "first_seen": "2026-12-18"
-        },
-        {
-          "board_id": "merl",
-          "posting_id": "https://www.merl.com/employment/internship-openings#EA0373",
-          "title": "EA0373: Internship - Safe and Agile Locomanipulation",
-          "url": "https://www.merl.com/employment/internship-openings#EA0373",
-          "location": null,
-          "raw_updated_at": null,
-          "tags": [
-            "student-role"
-          ],
-          "first_seen": "2026-12-18"
-        }
-      ],
+      "added": [],
       "removed": [],
       "changed": [],
       "total_postings": 41
@@ -1435,9 +774,9 @@
     }
   ],
   "summary": {
-    "added": 68,
-    "removed": 51,
-    "changed": 7,
+    "added": 33,
+    "removed": 26,
+    "changed": 5,
     "boards_ok": 7,
     "boards_error": 1,
     "boards_skipped": 0
