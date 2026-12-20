@@ -86,7 +86,7 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 ---
 
 <!-- REQCON:START -->
-**Last scan:** 2026-12-19 10:09 EST · 8 boards · 33 new · 26 removed
+**Last scan:** 2026-12-20 10:25 EST · 8 boards · 3 new · 3 removed
 
 ✅ Lila Sciences · ✅ BillionToOne · ✅ Anduril · ✅ Formlabs · ✅ STR · ⚠️ Draper · ✅ MERL (Mitsubishi Electric Research Labs) · ✅ Ubicept
 
@@ -101,6 +101,9 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 | 🎓 Anduril | [2027 Product Sourcing Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5296461007?gh_jid=5296461007) | Bellevue, Washington, United States; Costa Mesa, California, United States | 2026-12-16 |
 | 🎓 Anduril | [2027 Operational Support Specialist Intern](https://boards.greenhouse.io/andurilindustries/jobs/5291693007?gh_jid=5291693007) | Quincy, Massachusetts, United States | 2026-12-15 |
 | 🎓 Anduril | [2027 Program Manager Intern](https://boards.greenhouse.io/andurilindustries/jobs/5286702007?gh_jid=5286702007) | Honolulu, Hawaii, United States | 2026-12-15 |
+| Anduril | [Manufacturing Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5329973007?gh_jid=5329973007) | Waltham, Massachusetts, United States | 2026-12-20 |
+| Anduril | [Senior Manufacturing Engineer, Electrical Systems ](https://boards.greenhouse.io/andurilindustries/jobs/5332355007?gh_jid=5332355007) | Waltham, Massachusetts, United States | 2026-12-20 |
+| Anduril | [Senior Manufacturing Engineer, Electro-Mechanical ](https://boards.greenhouse.io/andurilindustries/jobs/5332352007?gh_jid=5332352007) | Waltham, Massachusetts, United States | 2026-12-20 |
 | Anduril | [Certified TEMPEST, Secure Communications](https://boards.greenhouse.io/andurilindustries/jobs/5331273007?gh_jid=5331273007) | Ashville, Ohio, United States | 2026-12-19 |
 | Anduril | [Chief Engineer, EW](https://boards.greenhouse.io/andurilindustries/jobs/5155022007?gh_jid=5155022007) | Costa Mesa, California, United States | 2026-12-19 |
 | Anduril | [Director of Talent Acquisition, Production Site Operations](https://boards.greenhouse.io/andurilindustries/jobs/5331703007?gh_jid=5331703007) | Costa Mesa, California, United States | 2026-12-19 |
@@ -121,11 +124,8 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 | Anduril | [Senior Field Manufacturing Engineer, Missiles](https://boards.greenhouse.io/andurilindustries/jobs/5329563007?gh_jid=5329563007) | Remote | 2026-12-19 |
 | Anduril | [Senior Field Manufacturing Engineer, Missiles](https://boards.greenhouse.io/andurilindustries/jobs/5331607007?gh_jid=5331607007) | Ashville, Ohio, United States; McHenry, Mississippi, United States; Remote | 2026-12-19 |
 | Anduril | [Senior Firmware Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5331505007?gh_jid=5331505007) | Goleta, California, United States | 2026-12-19 |
-| Anduril | [Senior Global Sourcing Manager, Castings](https://boards.greenhouse.io/andurilindustries/jobs/5331849007?gh_jid=5331849007) | Costa Mesa, California, United States | 2026-12-19 |
-| Anduril | [Senior Manager Inbound Logistics, Sentry ](https://boards.greenhouse.io/andurilindustries/jobs/5331357007?gh_jid=5331357007) | Costa Mesa, California, United States | 2026-12-19 |
-| Anduril | [Senior Manager, Space Data Management](https://boards.greenhouse.io/andurilindustries/jobs/5330755007?gh_jid=5330755007) | Costa Mesa, California, United States | 2026-12-19 |
 
-…and 262 more — see the [latest digest](reports/reqcon-2026-12-19.md).
+…and 261 more — see the [latest digest](reports/reqcon-2026-12-20.md).
 
 <details>
 <summary>All tracked postings (3513)</summary>
@@ -305,7 +305,7 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 - [Senior Stock Plan Administrator ](https://job-boards.greenhouse.io/billiontoone/jobs/4730826005) — Remote
 - [Strategic Account Manager](https://job-boards.greenhouse.io/billiontoone/jobs/4766076005) — Denver, CO
 
-**Anduril** (2643)
+**Anduril** (2644)
 - 🎓 [2027 Brand Marketing Intern](https://boards.greenhouse.io/andurilindustries/jobs/5261731007?gh_jid=5261731007) — Costa Mesa, California, United States
 - 🎓 [2027 Business Operations Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5271672007?gh_jid=5271672007) — Ashville, Ohio, United States; Costa Mesa, California, United States
 - 🎓 [2027 Business Operations Intern - Connected Warfare](https://boards.greenhouse.io/andurilindustries/jobs/5271826007?gh_jid=5271826007) — Costa Mesa, California, United States; Seattle, Washington, United States; Washington, District of Columbia, United States
