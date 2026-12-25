@@ -1,46 +1,11 @@
 {
-  "run_at": "2026-12-24T11:50:24.449140-05:00",
+  "run_at": "2026-12-25T11:50:11.626677-05:00",
   "boards": [
     {
       "board_id": "lila-sciences",
       "status": "ok",
       "added": [],
-      "removed": [
-        {
-          "board_id": "lila-sciences",
-          "posting_id": "4423504009",
-          "title": "Platform Scientist I/II, Functional Materials Instrumentation",
-          "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4423504009",
-          "location": "Cambridge, MA USA",
-          "raw_updated_at": "2026-12-22T15:41:00-05:00",
-          "tags": [],
-          "first_seen": "2026-10-06"
-        },
-        {
-          "board_id": "lila-sciences",
-          "posting_id": "4465061009",
-          "title": "Co-Op, AI Nucleic Acid Design",
-          "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4465061009",
-          "location": "San Francisco, CA USA",
-          "raw_updated_at": "2026-12-22T15:41:00-05:00",
-          "tags": [
-            "student-role"
-          ],
-          "first_seen": "2026-10-27"
-        },
-        {
-          "board_id": "lila-sciences",
-          "posting_id": "4477308009",
-          "title": "Co-Op, IT/OT Security Analyst",
-          "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4477308009",
-          "location": "Cambridge, MA USA",
-          "raw_updated_at": "2026-12-22T15:41:00-05:00",
-          "tags": [
-            "student-role"
-          ],
-          "first_seen": "2026-11-09"
-        }
-      ],
+      "removed": [],
       "changed": [],
       "total_postings": 90
     },
@@ -50,137 +15,85 @@
       "added": [
         {
           "board_id": "billiontoone",
-          "posting_id": "4766710005",
-          "title": "User Research and Insights Manager",
-          "url": "https://job-boards.greenhouse.io/billiontoone/jobs/4766710005",
-          "location": "Menlo Park, CA",
-          "raw_updated_at": "2026-12-23T21:14:41-05:00",
+          "posting_id": "4767057005",
+          "title": "Oncology Medical Science Liaison",
+          "url": "https://job-boards.greenhouse.io/billiontoone/jobs/4767057005",
+          "location": "Southern California",
+          "raw_updated_at": "2026-12-24T13:27:47-05:00",
           "tags": [],
-          "first_seen": "2026-12-24"
-        }
-      ],
-      "removed": [],
-      "changed": [],
-      "total_postings": 76
-    },
-    {
-      "board_id": "anduril",
-      "status": "ok",
-      "added": [
-        {
-          "board_id": "anduril",
-          "posting_id": "5336183007",
-          "title": "Forward Deployed Engineer",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5336183007?gh_jid=5336183007",
-          "location": "Waltham, Massachusetts, United States",
-          "raw_updated_at": "2026-12-23T15:30:30-05:00",
-          "tags": [],
-          "first_seen": "2026-12-24"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5336116007",
-          "title": "Senior Mission Software Engineer",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5336116007?gh_jid=5336116007",
-          "location": "Waltham, Massachusetts, United States",
-          "raw_updated_at": "2026-12-23T14:47:03-05:00",
-          "tags": [],
-          "first_seen": "2026-12-24"
-        },
-        {
-          "board_id": "anduril",
-          "posting_id": "5336139007",
-          "title": "Senior Production Software Engineer",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5336139007?gh_jid=5336139007",
-          "location": "Waltham, Massachusetts, United States",
-          "raw_updated_at": "2026-12-23T15:05:42-05:00",
-          "tags": [],
-          "first_seen": "2026-12-24"
+          "first_seen": "2026-12-25"
         }
       ],
       "removed": [
         {
-          "board_id": "anduril",
-          "posting_id": "5244483007",
-          "title": "Supplier Quality Data Analytics Engineer",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5244483007?gh_jid=5244483007",
-          "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-22T19:46:20-05:00",
+          "board_id": "billiontoone",
+          "posting_id": "4738692005",
+          "title": "Senior Process Engineer, Oncology",
+          "url": "https://job-boards.greenhouse.io/billiontoone/jobs/4738692005",
+          "location": "Menlo Park, CA",
+          "raw_updated_at": "2026-09-29T20:00:22-04:00",
           "tags": [],
-          "first_seen": "2026-10-07"
+          "first_seen": "2026-09-30"
         },
         {
-          "board_id": "anduril",
-          "posting_id": "5327157007",
-          "title": "Senior Mission Software Engineer",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5327157007?gh_jid=5327157007",
-          "location": "Waltham, Massachusetts, United States",
-          "raw_updated_at": "2026-12-22T19:46:20-05:00",
+          "board_id": "billiontoone",
+          "posting_id": "4758136005",
+          "title": "Oncology Medical Science Liaison",
+          "url": "https://job-boards.greenhouse.io/billiontoone/jobs/4758136005",
+          "location": "Southern California",
+          "raw_updated_at": "2026-11-23T18:56:03-05:00",
           "tags": [],
-          "first_seen": "2026-12-15"
+          "first_seen": "2026-11-24"
         }
       ],
       "changed": [],
-      "total_postings": 2650
+      "total_postings": 75
+    },
+    {
+      "board_id": "anduril",
+      "status": "ok",
+      "added": [],
+      "removed": [
+        {
+          "board_id": "anduril",
+          "posting_id": "5172083007",
+          "title": "Chief Engineer, Navy Airpower",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5172083007?gh_jid=5172083007",
+          "location": "Costa Mesa, California, United States",
+          "raw_updated_at": "2026-12-22T19:46:20-05:00",
+          "tags": [],
+          "first_seen": "2026-09-11"
+        }
+      ],
+      "changed": [],
+      "total_postings": 2649
     },
     {
       "board_id": "formlabs",
       "status": "ok",
       "added": [],
-      "removed": [
-        {
-          "board_id": "formlabs",
-          "posting_id": "8319126",
-          "title": "Immigration - Materials Sourcing Lead",
-          "url": "https://careers.formlabs.com/job/8319126/apply/?gh_jid=8319126",
-          "location": "Somerville, MA",
-          "raw_updated_at": "2026-12-10T12:38:43-05:00",
-          "tags": [],
-          "first_seen": "2026-12-10"
-        }
-      ],
+      "removed": [],
       "changed": [],
       "total_postings": 302
     },
     {
       "board_id": "str",
       "status": "ok",
-      "added": [
-        {
-          "board_id": "str",
-          "posting_id": "4738549006",
-          "title": "RF Hardware Engineer",
-          "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4738549006",
-          "location": "Woburn, MA",
-          "raw_updated_at": "2026-12-23T16:02:43-05:00",
-          "tags": [],
-          "first_seen": "2026-12-24"
-        },
-        {
-          "board_id": "str",
-          "posting_id": "4738542006",
-          "title": "RF Hardware Engineer",
-          "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4738542006",
-          "location": "Woburn, MA",
-          "raw_updated_at": "2026-12-23T16:02:16-05:00",
-          "tags": [],
-          "first_seen": "2026-12-24"
-        }
-      ],
+      "added": [],
       "removed": [
         {
           "board_id": "str",
-          "posting_id": "4713214006",
-          "title": "Principal Investigator for Undersea Systems",
-          "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4713214006",
+          "posting_id": "4710582006",
+          "title": "Senior Embedded Signal Processing Engineer for Undersea Systems",
+          "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4710582006",
           "location": "Woburn, MA",
           "raw_updated_at": "2026-12-18T13:14:11-05:00",
           "tags": [],
-          "first_seen": "2026-09-17"
+          "first_seen": "2026-09-04"
         }
       ],
       "changed": [],
-      "total_postings": 157
+      "total_postings": 156
     },
     {
       "board_id": "draper",
@@ -190,46 +103,8 @@
     {
       "board_id": "merl",
       "status": "ok",
-      "added": [
-        {
-          "board_id": "merl",
-          "posting_id": "https://www.merl.com/employment/internship-openings#MS0375",
-          "title": "MS0375: Internship - Optimal Design of Carbon Capture Processes",
-          "url": "https://www.merl.com/employment/internship-openings#MS0375",
-          "location": null,
-          "raw_updated_at": null,
-          "tags": [
-            "student-role"
-          ],
-          "first_seen": "2026-12-24"
-        },
-        {
-          "board_id": "merl",
-          "posting_id": "https://www.merl.com/employment/internship-openings#MS0376",
-          "title": "MS0376: Internship - Modeling, Control, and Estimation for Low-Temperature Plasmas",
-          "url": "https://www.merl.com/employment/internship-openings#MS0376",
-          "location": null,
-          "raw_updated_at": null,
-          "tags": [
-            "student-role"
-          ],
-          "first_seen": "2026-12-24"
-        }
-      ],
-      "removed": [
-        {
-          "board_id": "merl",
-          "posting_id": "https://www.merl.com/employment/internship-openings#EA0373",
-          "title": "EA0373: Internship - Safe and Agile Locomanipulation",
-          "url": "https://www.merl.com/employment/internship-openings#EA0373",
-          "location": null,
-          "raw_updated_at": null,
-          "tags": [
-            "student-role"
-          ],
-          "first_seen": "2026-12-18"
-        }
-      ],
+      "added": [],
+      "removed": [],
       "changed": [],
       "total_postings": 41
     },
@@ -243,8 +118,8 @@
     }
   ],
   "summary": {
-    "added": 8,
-    "removed": 8,
+    "added": 1,
+    "removed": 4,
     "changed": 0,
     "boards_ok": 7,
     "boards_error": 1,
