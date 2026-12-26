@@ -86,7 +86,7 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 ---
 
 <!-- REQCON:START -->
-**Last scan:** 2026-12-25 11:50 EST · 8 boards · 1 new · 4 removed
+**Last scan:** 2026-12-26 10:53 EST · 8 boards · 0 new · 2 removed
 
 ✅ Lila Sciences · ✅ BillionToOne · ✅ Anduril · ✅ Formlabs · ✅ STR · ⚠️ Draper · ✅ MERL (Mitsubishi Electric Research Labs) · ✅ Ubicept
 
@@ -125,16 +125,14 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 | Anduril | [Manufacturing Engineer, Materials and Processes, Space](https://boards.greenhouse.io/andurilindustries/jobs/5334944007?gh_jid=5334944007) | Costa Mesa, California, United States | 2026-12-23 |
 | Anduril | [Manufacturing Engineer, PCBA, Space](https://boards.greenhouse.io/andurilindustries/jobs/5334934007?gh_jid=5334934007) | Costa Mesa, California, United States | 2026-12-23 |
 
-…and 177 more — see the [latest digest](reports/reqcon-2026-12-25.md).
+…and 144 more — see the [latest digest](reports/reqcon-2026-12-26.md).
 
 <details>
-<summary>All tracked postings (3535)</summary>
+<summary>All tracked postings (3533)</summary>
 
-**Lila Sciences** (90)
-- 🎓 [Co-Op, Automated Systems Engineer](https://job-boards.greenhouse.io/lilasciences/jobs/4462594009) — Cambridge, MA USA
+**Lila Sciences** (88)
 - 🎓 [Co-op, Mechatronics Engineer](https://job-boards.greenhouse.io/lilasciences/jobs/4465068009) — Cambridge, MA USA
 - 🎓 [Co-Op, Reaction Prediction & Benchmarking](https://job-boards.greenhouse.io/lilasciences/jobs/4465064009) — Cambridge, MA USA; San Francisco, CA USA
-- 🎓 [Co-op, Software, Applied AI Platform Engineer](https://job-boards.greenhouse.io/lilasciences/jobs/4472540009) — San Francisco, CA USA
 - [(Senior) Director, Portfolio Strategy, Life Sciences](https://job-boards.greenhouse.io/lilasciences/jobs/4258093009) — Cambridge, MA USA
 - [Associate Director / Director, Customer Delivery Management, Life Sciences](https://job-boards.greenhouse.io/lilasciences/jobs/4184652009) — Cambridge, MA USA
 - [Associate Director / Director, HT Assay Core](https://job-boards.greenhouse.io/lilasciences/jobs/4527763009) — Cambridge, MA USA
@@ -535,8 +533,10 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 - [Controls Technician (2nd Shift), Manufacturing Automation  ](https://boards.greenhouse.io/andurilindustries/jobs/5234683007?gh_jid=5234683007) — Costa Mesa, California, United States
 - [Controls Technician, Manufacturing Automation  ](https://boards.greenhouse.io/andurilindustries/jobs/5234680007?gh_jid=5234680007) — Costa Mesa, California, United States
 - [Cooler Integration Technician](https://boards.greenhouse.io/andurilindustries/jobs/5328871007?gh_jid=5328871007) — Hudson, New Hampshire, United States
+- [Core Technology Operations Lead](https://boards.greenhouse.io/andurilindustries/jobs/5320914007?gh_jid=5320914007) — Costa Mesa, California, United States
+- [Cost Value Engineer, Secure Communications & Space (Active Clearance)](https://boards.greenhouse.io/andurilindustries/jobs/5029726007?gh_jid=5029726007) — Costa Mesa, California, United States
 
-_…truncated at 400 rows (3535 total)._
+_…truncated at 400 rows (3533 total)._
 
 </details>
 <!-- REQCON:END -->

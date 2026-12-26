@@ -1,51 +1,44 @@
 {
-  "run_at": "2026-12-25T11:50:11.626677-05:00",
+  "run_at": "2026-12-26T10:53:12.162279-05:00",
   "boards": [
     {
       "board_id": "lila-sciences",
       "status": "ok",
       "added": [],
-      "removed": [],
+      "removed": [
+        {
+          "board_id": "lila-sciences",
+          "posting_id": "4462594009",
+          "title": "Co-Op, Automated Systems Engineer",
+          "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4462594009",
+          "location": "Cambridge, MA USA",
+          "raw_updated_at": "2026-12-22T15:41:00-05:00",
+          "tags": [
+            "student-role"
+          ],
+          "first_seen": "2026-10-27"
+        },
+        {
+          "board_id": "lila-sciences",
+          "posting_id": "4472540009",
+          "title": "Co-op, Software, Applied AI Platform Engineer",
+          "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4472540009",
+          "location": "San Francisco, CA USA",
+          "raw_updated_at": "2026-12-22T15:41:00-05:00",
+          "tags": [
+            "student-role"
+          ],
+          "first_seen": "2026-11-09"
+        }
+      ],
       "changed": [],
-      "total_postings": 90
+      "total_postings": 88
     },
     {
       "board_id": "billiontoone",
       "status": "ok",
-      "added": [
-        {
-          "board_id": "billiontoone",
-          "posting_id": "4767057005",
-          "title": "Oncology Medical Science Liaison",
-          "url": "https://job-boards.greenhouse.io/billiontoone/jobs/4767057005",
-          "location": "Southern California",
-          "raw_updated_at": "2026-12-24T13:27:47-05:00",
-          "tags": [],
-          "first_seen": "2026-12-25"
-        }
-      ],
-      "removed": [
-        {
-          "board_id": "billiontoone",
-          "posting_id": "4738692005",
-          "title": "Senior Process Engineer, Oncology",
-          "url": "https://job-boards.greenhouse.io/billiontoone/jobs/4738692005",
-          "location": "Menlo Park, CA",
-          "raw_updated_at": "2026-09-29T20:00:22-04:00",
-          "tags": [],
-          "first_seen": "2026-09-30"
-        },
-        {
-          "board_id": "billiontoone",
-          "posting_id": "4758136005",
-          "title": "Oncology Medical Science Liaison",
-          "url": "https://job-boards.greenhouse.io/billiontoone/jobs/4758136005",
-          "location": "Southern California",
-          "raw_updated_at": "2026-11-23T18:56:03-05:00",
-          "tags": [],
-          "first_seen": "2026-11-24"
-        }
-      ],
+      "added": [],
+      "removed": [],
       "changed": [],
       "total_postings": 75
     },
@@ -53,18 +46,7 @@
       "board_id": "anduril",
       "status": "ok",
       "added": [],
-      "removed": [
-        {
-          "board_id": "anduril",
-          "posting_id": "5172083007",
-          "title": "Chief Engineer, Navy Airpower",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5172083007?gh_jid=5172083007",
-          "location": "Costa Mesa, California, United States",
-          "raw_updated_at": "2026-12-22T19:46:20-05:00",
-          "tags": [],
-          "first_seen": "2026-09-11"
-        }
-      ],
+      "removed": [],
       "changed": [],
       "total_postings": 2649
     },
@@ -80,18 +62,7 @@
       "board_id": "str",
       "status": "ok",
       "added": [],
-      "removed": [
-        {
-          "board_id": "str",
-          "posting_id": "4710582006",
-          "title": "Senior Embedded Signal Processing Engineer for Undersea Systems",
-          "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4710582006",
-          "location": "Woburn, MA",
-          "raw_updated_at": "2026-12-18T13:14:11-05:00",
-          "tags": [],
-          "first_seen": "2026-09-04"
-        }
-      ],
+      "removed": [],
       "changed": [],
       "total_postings": 156
     },
@@ -118,8 +89,8 @@
     }
   ],
   "summary": {
-    "added": 1,
-    "removed": 4,
+    "added": 0,
+    "removed": 2,
     "changed": 0,
     "boards_ok": 7,
     "boards_error": 1,
