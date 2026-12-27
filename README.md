@@ -86,7 +86,7 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 ---
 
 <!-- REQCON:START -->
-**Last scan:** 2026-12-26 10:53 EST · 8 boards · 0 new · 2 removed
+**Last scan:** 2026-12-27 11:36 EST · 8 boards · 0 new · 3 removed
 
 ✅ Lila Sciences · ✅ BillionToOne · ✅ Anduril · ✅ Formlabs · ✅ STR · ⚠️ Draper · ✅ MERL (Mitsubishi Electric Research Labs) · ✅ Ubicept
 
@@ -125,10 +125,10 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 | Anduril | [Manufacturing Engineer, Materials and Processes, Space](https://boards.greenhouse.io/andurilindustries/jobs/5334944007?gh_jid=5334944007) | Costa Mesa, California, United States | 2026-12-23 |
 | Anduril | [Manufacturing Engineer, PCBA, Space](https://boards.greenhouse.io/andurilindustries/jobs/5334934007?gh_jid=5334934007) | Costa Mesa, California, United States | 2026-12-23 |
 
-…and 144 more — see the [latest digest](reports/reqcon-2026-12-26.md).
+…and 141 more — see the [latest digest](reports/reqcon-2026-12-27.md).
 
 <details>
-<summary>All tracked postings (3533)</summary>
+<summary>All tracked postings (3530)</summary>
 
 **Lila Sciences** (88)
 - 🎓 [Co-op, Mechatronics Engineer](https://job-boards.greenhouse.io/lilasciences/jobs/4465068009) — Cambridge, MA USA
@@ -297,7 +297,7 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 - [Strategic Account Manager](https://job-boards.greenhouse.io/billiontoone/jobs/4766076005) — Denver, CO
 - [User Research and Insights Manager](https://job-boards.greenhouse.io/billiontoone/jobs/4766710005) — Menlo Park, CA
 
-**Anduril** (2649)
+**Anduril** (2646)
 - 🎓 [2027 Brand Marketing Intern](https://boards.greenhouse.io/andurilindustries/jobs/5261731007?gh_jid=5261731007) — Costa Mesa, California, United States
 - 🎓 [2027 Business Operations Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5271672007?gh_jid=5271672007) — Ashville, Ohio, United States; Costa Mesa, California, United States
 - 🎓 [2027 Business Operations Intern - Connected Warfare](https://boards.greenhouse.io/andurilindustries/jobs/5271826007?gh_jid=5271826007) — Costa Mesa, California, United States; Seattle, Washington, United States; Washington, District of Columbia, United States
@@ -536,7 +536,7 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 - [Core Technology Operations Lead](https://boards.greenhouse.io/andurilindustries/jobs/5320914007?gh_jid=5320914007) — Costa Mesa, California, United States
 - [Cost Value Engineer, Secure Communications & Space (Active Clearance)](https://boards.greenhouse.io/andurilindustries/jobs/5029726007?gh_jid=5029726007) — Costa Mesa, California, United States
 
-_…truncated at 400 rows (3533 total)._
+_…truncated at 400 rows (3530 total)._
 
 </details>
 <!-- REQCON:END -->
