@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-27T11:36:39.059416-05:00",
+  "run_at": "2026-12-28T15:17:56.350150-05:00",
   "boards": [
     {
       "board_id": "lila-sciences",
@@ -13,48 +13,353 @@
       "board_id": "billiontoone",
       "status": "ok",
       "added": [],
-      "removed": [],
+      "removed": [
+        {
+          "board_id": "billiontoone",
+          "posting_id": "4747896005",
+          "title": "Prenatal Account Executive",
+          "url": "https://job-boards.greenhouse.io/billiontoone/jobs/4747896005",
+          "location": "Columbus, GA",
+          "raw_updated_at": "2026-10-26T23:20:02-04:00",
+          "tags": [],
+          "first_seen": "2026-10-27"
+        }
+      ],
       "changed": [],
-      "total_postings": 75
+      "total_postings": 74
     },
     {
       "board_id": "anduril",
       "status": "ok",
-      "added": [],
+      "added": [
+        {
+          "board_id": "anduril",
+          "posting_id": "5338823007",
+          "title": "Electrical Engineer, Manufacturing Test",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5338823007?gh_jid=5338823007",
+          "location": "Fort Collins, Colorado, United States",
+          "raw_updated_at": "2026-12-28T14:55:00-05:00",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5338817007",
+          "title": "Hardware Reliability Engineer, Radar Systems",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5338817007?gh_jid=5338817007",
+          "location": "Fort Collins, Colorado, United States",
+          "raw_updated_at": "2026-12-28T14:46:33-05:00",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5338845007",
+          "title": "Manager, Manufacturing Test Engineering, Electromagnetic Warfare",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5338845007?gh_jid=5338845007",
+          "location": "Irvine, California, United States",
+          "raw_updated_at": "2026-12-28T14:57:18-05:00",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5338870007",
+          "title": "Manager, RF Manufacturing Test Engineering",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5338870007?gh_jid=5338870007",
+          "location": "Irvine, California, United States",
+          "raw_updated_at": "2026-12-28T15:07:33-05:00",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5338515007",
+          "title": "NPI Quality Engineer",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5338515007?gh_jid=5338515007",
+          "location": "Fort Collins, Colorado, United States",
+          "raw_updated_at": "2026-12-28T10:11:32-05:00",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5338833007",
+          "title": "RF Manufacturing Test Engineer",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5338833007?gh_jid=5338833007",
+          "location": "Fort Collins, Colorado, United States",
+          "raw_updated_at": "2026-12-28T14:55:02-05:00",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5338835007",
+          "title": "Senior Electrical Engineer, Manufacturing Test",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5338835007?gh_jid=5338835007",
+          "location": "Fort Collins, Colorado, United States",
+          "raw_updated_at": "2026-12-28T14:55:04-05:00",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5338816007",
+          "title": "Senior Hardware Reliability Engineer, Radar Systems",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5338816007?gh_jid=5338816007",
+          "location": "Fort Collins, Colorado, United States",
+          "raw_updated_at": "2026-12-28T14:44:13-05:00",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5338866007",
+          "title": "Senior Manager, Hardware Test Engineering",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5338866007?gh_jid=5338866007",
+          "location": "Irvine, California, United States",
+          "raw_updated_at": "2026-12-28T15:05:10-05:00",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5338848007",
+          "title": "Senior Manager, Manufacturing Test Engineering, Electromagnetic Warfare",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5338848007?gh_jid=5338848007",
+          "location": "Irvine, California, United States",
+          "raw_updated_at": "2026-12-28T14:59:21-05:00",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5338858007",
+          "title": "Senior Manager, Production Test, Electromagnetic Warfare",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5338858007?gh_jid=5338858007",
+          "location": "Irvine, California, United States",
+          "raw_updated_at": "2026-12-28T15:03:41-05:00",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5338867007",
+          "title": "Senior Manager, RF Manufacturing Test Engineering",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5338867007?gh_jid=5338867007",
+          "location": "Irvine, California, United States",
+          "raw_updated_at": "2026-12-28T15:06:51-05:00",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5338842007",
+          "title": "Senior Manufacturing Engineer, Radar Systems",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5338842007?gh_jid=5338842007",
+          "location": "Fort Collins, Colorado, United States",
+          "raw_updated_at": "2026-12-28T14:56:26-05:00",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5338841007",
+          "title": "Senior Manufacturing Test Engineer, Radar Systems",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5338841007?gh_jid=5338841007",
+          "location": "Fort Collins, Colorado, United States",
+          "raw_updated_at": "2026-12-28T14:55:05-05:00",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5338525007",
+          "title": "Senior NPI Quality Engineer",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5338525007?gh_jid=5338525007",
+          "location": "Fort Collins, Colorado, United States",
+          "raw_updated_at": "2026-12-28T10:16:42-05:00",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5338523007",
+          "title": "Senior Quality Engineer, Radar Systems",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5338523007?gh_jid=5338523007",
+          "location": "Fort Collins, Colorado, United States",
+          "raw_updated_at": "2026-12-28T10:16:55-05:00",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        }
+      ],
       "removed": [
         {
           "board_id": "anduril",
-          "posting_id": "5291687007",
-          "title": "Maintenance Technician",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5291687007?gh_jid=5291687007",
-          "location": "McHenry, Mississippi, United States",
+          "posting_id": "5261431007",
+          "title": "Manager, Hardware Test Engineering",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5261431007?gh_jid=5261431007",
+          "location": "Irvine, California, United States",
+          "raw_updated_at": "2026-12-22T19:46:20-05:00",
+          "tags": [],
+          "first_seen": "2026-10-08"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5272764007",
+          "title": "Manager, Manufacturing Test Engineering, Electromagnetic Warfare",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5272764007?gh_jid=5272764007",
+          "location": "Irvine, California, United States",
+          "raw_updated_at": "2026-12-22T19:46:20-05:00",
+          "tags": [],
+          "first_seen": "2026-10-23"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5279436007",
+          "title": "Supervisor, Accounts Payable",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5279436007?gh_jid=5279436007",
+          "location": "Costa Mesa, California, United States",
+          "raw_updated_at": "2026-12-22T19:46:20-05:00",
+          "tags": [],
+          "first_seen": "2026-10-30"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5282382007",
+          "title": "Production Test Engineering Manager, EW",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5282382007?gh_jid=5282382007",
+          "location": "Irvine, California, United States",
+          "raw_updated_at": "2026-12-22T19:46:20-05:00",
+          "tags": [],
+          "first_seen": "2026-11-03"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5282383007",
+          "title": "Manufacturing Test Engineering Manager",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5282383007?gh_jid=5282383007",
+          "location": "Irvine, California, United States",
+          "raw_updated_at": "2026-12-22T19:46:20-05:00",
+          "tags": [],
+          "first_seen": "2026-11-03"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5282384007",
+          "title": "Hardware Test Engineering Manager",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5282384007?gh_jid=5282384007",
+          "location": "Irvine, California, United States",
+          "raw_updated_at": "2026-12-22T19:46:20-05:00",
+          "tags": [],
+          "first_seen": "2026-11-03"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5282385007",
+          "title": "Manager, RF Manufacturing Test Engineering",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5282385007?gh_jid=5282385007",
+          "location": "Irvine, California, United States",
+          "raw_updated_at": "2026-12-22T19:46:20-05:00",
+          "tags": [],
+          "first_seen": "2026-11-03"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5307295007",
+          "title": "Hardware Reliability Engineer, Battlespace Awareness",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5307295007?gh_jid=5307295007",
+          "location": "Fort Collins, Colorado, United States",
           "raw_updated_at": "2026-12-22T19:46:20-05:00",
           "tags": [],
           "first_seen": "2026-11-23"
         },
         {
           "board_id": "anduril",
-          "posting_id": "5301984007",
-          "title": "Senior Mechanical Engineer, Ground Maneuver",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5301984007?gh_jid=5301984007",
-          "location": "Costa Mesa, California, United States",
+          "posting_id": "5309736007",
+          "title": "Senior Hardware Reliability Engineer, Battlespace Awareness",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5309736007?gh_jid=5309736007",
+          "location": "Fort Collins, Colorado, United States",
           "raw_updated_at": "2026-12-22T19:46:20-05:00",
           "tags": [],
-          "first_seen": "2026-11-25"
+          "first_seen": "2026-11-26"
         },
         {
           "board_id": "anduril",
-          "posting_id": "5321716007",
-          "title": "Staff Mechanical Engineer, Ground Maneuver",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5321716007?gh_jid=5321716007",
-          "location": "Costa Mesa, California, United States",
+          "posting_id": "5320681007",
+          "title": "Electrical Engineer, Manufacturing Test",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5320681007?gh_jid=5320681007",
+          "location": "Fort Collins, Colorado, United States",
           "raw_updated_at": "2026-12-22T19:46:20-05:00",
           "tags": [],
-          "first_seen": "2026-12-09"
+          "first_seen": "2026-12-08"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5320683007",
+          "title": "RF Manufacturing Test Engineer",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5320683007?gh_jid=5320683007",
+          "location": "Fort Collins, Colorado, United States",
+          "raw_updated_at": "2026-12-22T19:46:20-05:00",
+          "tags": [],
+          "first_seen": "2026-12-08"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5326948007",
+          "title": "Senior Manufacturing Engineer, Radar Systems",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5326948007?gh_jid=5326948007",
+          "location": "Fort Collins, Colorado, United States",
+          "raw_updated_at": "2026-12-22T19:46:20-05:00",
+          "tags": [],
+          "first_seen": "2026-12-15"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5326951007",
+          "title": "Senior Manufacturing Test Engineer, Radar Systems",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5326951007?gh_jid=5326951007",
+          "location": "Fort Collins, Colorado, United States",
+          "raw_updated_at": "2026-12-22T19:46:20-05:00",
+          "tags": [],
+          "first_seen": "2026-12-15"
+        },
+        {
+          "board_id": "anduril",
+          "posting_id": "5326953007",
+          "title": "Senior Electrical Engineer, Manufacturing Test",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5326953007?gh_jid=5326953007",
+          "location": "Fort Collins, Colorado, United States",
+          "raw_updated_at": "2026-12-22T19:46:20-05:00",
+          "tags": [],
+          "first_seen": "2026-12-15"
         }
       ],
-      "changed": [],
-      "total_postings": 2646
+      "changed": [
+        {
+          "previous": {
+            "board_id": "anduril",
+            "posting_id": "5311747007",
+            "title": "Senior Hardware Reliability Engineer, Battlespace Awareness",
+            "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311747007?gh_jid=5311747007",
+            "location": "Broomfield, Colorado, United States",
+            "raw_updated_at": "2026-12-22T19:46:20-05:00",
+            "tags": [],
+            "first_seen": "2026-11-30"
+          },
+          "current": {
+            "board_id": "anduril",
+            "posting_id": "5311747007",
+            "title": "Senior Hardware Reliability Engineer, Radar Systems",
+            "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311747007?gh_jid=5311747007",
+            "location": "Broomfield, Colorado, United States",
+            "raw_updated_at": "2026-12-28T14:46:57-05:00",
+            "tags": [],
+            "first_seen": "2026-11-30"
+          }
+        }
+      ],
+      "total_postings": 2648
     },
     {
       "board_id": "formlabs",
@@ -67,15 +372,1471 @@
     {
       "board_id": "str",
       "status": "ok",
-      "added": [],
-      "removed": [],
+      "added": [
+        {
+          "board_id": "str",
+          "posting_id": "4738924006",
+          "title": "Lead Firmware Engineer",
+          "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4738924006",
+          "location": "Arlington, VA",
+          "raw_updated_at": "2026-12-28T12:51:27-05:00",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "str",
+          "posting_id": "4738926006",
+          "title": "Lead Firmware Engineer",
+          "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4738926006",
+          "location": "Melbourne, FL",
+          "raw_updated_at": "2026-12-28T12:56:01-05:00",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "str",
+          "posting_id": "4738925006",
+          "title": "Lead Firmware Engineer",
+          "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4738925006",
+          "location": "Atlanta, GA",
+          "raw_updated_at": "2026-12-28T12:54:00-05:00",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "str",
+          "posting_id": "4738927006",
+          "title": "Lead Firmware Engineer",
+          "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4738927006",
+          "location": "Dayton, OH",
+          "raw_updated_at": "2026-12-28T12:57:43-05:00",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "str",
+          "posting_id": "4738944006",
+          "title": "Senior Model-Based Systems Engineer",
+          "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4738944006",
+          "location": "Arlington, VA",
+          "raw_updated_at": "2026-12-28T13:18:27-05:00",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "str",
+          "posting_id": "4738947006",
+          "title": "Senior Model-Based Systems Engineer",
+          "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4738947006",
+          "location": "Melbourne, FL",
+          "raw_updated_at": "2026-12-28T13:21:37-05:00",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "str",
+          "posting_id": "4738945006",
+          "title": "Senior Model-Based Systems Engineer",
+          "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4738945006",
+          "location": "Atlanta, GA",
+          "raw_updated_at": "2026-12-28T13:19:25-05:00",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "str",
+          "posting_id": "4738946006",
+          "title": "Senior Model-Based Systems Engineer",
+          "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4738946006",
+          "location": "Dayton, OH",
+          "raw_updated_at": "2026-12-28T13:20:14-05:00",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        }
+      ],
+      "removed": [
+        {
+          "board_id": "str",
+          "posting_id": "4728236006",
+          "title": "Principal Embedded Software Architect (Top Secret Clearance Required)",
+          "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4728236006",
+          "location": "Woburn, MA",
+          "raw_updated_at": "2026-12-18T13:14:11-05:00",
+          "tags": [],
+          "first_seen": "2026-11-09"
+        },
+        {
+          "board_id": "str",
+          "posting_id": "4728238006",
+          "title": "Principal Embedded Software Architect (Top Secret Clearance Required)",
+          "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4728238006",
+          "location": "Arlington, VA",
+          "raw_updated_at": "2026-12-18T13:14:11-05:00",
+          "tags": [],
+          "first_seen": "2026-11-09"
+        },
+        {
+          "board_id": "str",
+          "posting_id": "4728251006",
+          "title": "Senior Embedded Software Engineer (Top Secret Clearance)",
+          "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4728251006",
+          "location": "Woburn, MA",
+          "raw_updated_at": "2026-12-18T13:14:11-05:00",
+          "tags": [],
+          "first_seen": "2026-11-09"
+        },
+        {
+          "board_id": "str",
+          "posting_id": "4729251006",
+          "title": "Principal Radar Systems Engineer",
+          "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4729251006",
+          "location": "Woburn, MA",
+          "raw_updated_at": "2026-12-18T13:14:11-05:00",
+          "tags": [],
+          "first_seen": "2026-11-13"
+        },
+        {
+          "board_id": "str",
+          "posting_id": "4729253006",
+          "title": "Principal Radar Systems Engineer",
+          "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4729253006",
+          "location": "Dayton, OH",
+          "raw_updated_at": "2026-12-18T13:14:11-05:00",
+          "tags": [],
+          "first_seen": "2026-11-13"
+        }
+      ],
       "changed": [],
-      "total_postings": 156
+      "total_postings": 159
     },
     {
       "board_id": "draper",
-      "status": "error",
-      "error": "POST https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs failed after 3 attempts: Client error '429 Too Many Requests' for url 'https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+      "status": "ok",
+      "added": [
+        {
+          "board_id": "draper",
+          "posting_id": "JR003179",
+          "title": "UI/UX Design Intern (Summer 2027)",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/UI-UX-Design-Intern--Summer-2027-_JR003179-1",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted Today",
+          "tags": [
+            "student-role"
+          ],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003286",
+          "title": "Senior Assembly Technician",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Senior-Assembly-Technician_JR003286",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 5 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003135",
+          "title": "Principal Embedded Software Engineer",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Principal-Embedded-Software-Engineer_JR003135",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 6 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003134",
+          "title": "Senior Embedded Software Engineer",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Senior-Embedded-Software-Engineer_JR003134",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 6 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003234",
+          "title": "Counsel, Intellectual Property",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Reston-VA/Counsel--Intellectual-Property_JR003234",
+          "location": "2 Locations",
+          "raw_updated_at": "Posted 7 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003247",
+          "title": "Sr. Contracts Representative - Microelectronics",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Sr-Contracts-Representative---Microelectronics_JR003247",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 7 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003282",
+          "title": "Senior Digital ASIC Architect",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Senior-Digital-ASIC-Architect_JR003282",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 7 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003261",
+          "title": "Program Manager - Radiation Hardened Electronic Parts",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Program-Manager---Radiation-Hardened-Electronic-Parts_JR003261",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 10 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003258",
+          "title": "Assembly Area Supervisor",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Assembly-Area-Supervisor_JR003258",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 11 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003242",
+          "title": "Senior Analyst, Security & IT Operations",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Senior-Analyst--Security---IT-Operations_JR003242",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 12 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003269",
+          "title": "Contracts Closeout Intern (Summer 2027)",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Contracts-Closeout-Intern--Summer-2027-_JR003269",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 13 Days Ago",
+          "tags": [
+            "student-role"
+          ],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003270",
+          "title": "Contracts Intern (Summer 2027)",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Contracts-Intern--Summer-2027-_JR003270",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 13 Days Ago",
+          "tags": [
+            "student-role"
+          ],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003249",
+          "title": "Flight Software Engineer",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Flight-Software-Engineer_JR003249",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 13 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003251",
+          "title": "Hardware Embedded Software Engineer",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Hardware-Embedded-Software-Engineer_JR003251",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 13 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003266",
+          "title": "Embedded Software Engineer",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Embedded-Software-Engineer_JR003266",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 13 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003264",
+          "title": "Flight Software Engineer",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Flight-Software-Engineer_JR003264",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 13 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003245",
+          "title": "Flight Software Engineer",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Flight-Software-Engineer_JR003245",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 13 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003184",
+          "title": "Software Flight Engr S/W MTS2",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Software-Flight-Engr-S-W-MTS2_JR003184",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 13 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003267",
+          "title": "Senior/Principal Condensed Matter Physicist",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Senior-Principal-Condensed-Matter-Physicist_JR003267",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 13 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003225",
+          "title": "Program Manager 3",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Program-Manager-3_JR003225-1",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 13 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003226",
+          "title": "Program Director 1 - Air Force and Missile Defense Strategic Systems",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Reston-VA/Program-Director-1---Air-Force-and-Missile-Defense-Strategic-Systems_JR003226",
+          "location": "2 Locations",
+          "raw_updated_at": "Posted 13 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003221",
+          "title": "Production Test Engineer",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Production-Test-Engineer_JR003221",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 14 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003253",
+          "title": "Senior MEMS Product Engineer",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Senior-MEMS-Product-Engineer_JR003253",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 14 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003118",
+          "title": "Sr. Property Specialist",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Sr-Property-Specialist_JR003118-1",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 14 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003008",
+          "title": "System Concepts Engineer",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/System-Concepts-Engineer_JR003008",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 14 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003243",
+          "title": "HRIS Manager",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/HRIS-Manager_JR003243",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 14 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR002883",
+          "title": "Electro-Mechanical Instrument Co-op (Spring 2027)",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Electro-Mechanical-Instrument-Co-op--Spring-2027-_JR002883-1",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 18 Days Ago",
+          "tags": [
+            "student-role"
+          ],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003147",
+          "title": "Mechanic A - 2nd shift",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Mechanic-A_JR003147-1",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 18 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003218",
+          "title": "Software Engineering Intern (Summer 2027)",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 18 Days Ago",
+          "tags": [
+            "student-role"
+          ],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003236",
+          "title": "Director, Enterprise Risk Management",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Reston-VA/Director--Enterprise-Risk-Management_JR003236",
+          "location": "2 Locations",
+          "raw_updated_at": "Posted 18 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003124",
+          "title": "Sr. Government Property Analyst",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Government-Property-Analyst_JR003124",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 19 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR002837",
+          "title": "Sr. Financial Analyst",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Sr-Financial-Analyst_JR002837",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 19 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003190",
+          "title": "Software Flight Engineer",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Software-Flight-Engr-S-W-MTS2_JR003190",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 20 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003235",
+          "title": "Senior Counsel, Intellectual Property",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Reston-VA/Senior-Counsel--Intellectual-Property_JR003235",
+          "location": "2 Locations",
+          "raw_updated_at": "Posted 20 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003219",
+          "title": "Systems Concepts and Design Intern (Summer 2027)",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Systems-Concepts-and-Design-Intern--Summer-2027-_JR003219",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 20 Days Ago",
+          "tags": [
+            "student-role"
+          ],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003196",
+          "title": "Data Deliverables Analyst",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Data-Deliverables-Manager_JR003196",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 20 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003149",
+          "title": "ISSO 2",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Clearfield-UT/ISSO-2_JR003149",
+          "location": "Clearfield, UT",
+          "raw_updated_at": "Posted 20 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003156",
+          "title": "Systems Integration & Test Intern (Summer 2027)",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Systems-Integration---Test-Intern--Summer-2027-_JR003156",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 21 Days Ago",
+          "tags": [
+            "student-role"
+          ],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003210",
+          "title": "Systems Concepts & Design Intern (Summer 2027)",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Systems-Concepts---Design-Intern--Summer-2027-_JR003210",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 21 Days Ago",
+          "tags": [
+            "student-role"
+          ],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003216",
+          "title": "Senior Instrument Engineer",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Senior-Instrument-Engineer_JR003216",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 21 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003215",
+          "title": "Estimating and Pricing Director",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Estimating-and-Pricing-Director_JR003215",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 21 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003205",
+          "title": "Senior Requirements and Test Engineer",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Senior-Requirements-and-Test-Engineer_JR003205",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 24 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003189",
+          "title": "Cyber Effects Engineering Intern (Summer 2027)",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Cyber-Effects-Engineering-Intern--Summer-2027-_JR003189",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 24 Days Ago",
+          "tags": [
+            "student-role"
+          ],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003213",
+          "title": "Sr. Program Finance Analyst",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Sr-Program-Finance-Analyst_JR003213",
+          "location": "3 Locations",
+          "raw_updated_at": "Posted 24 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003123",
+          "title": "Principal Supply Chain Analyst",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Principal-Supply-Chain-Analyst_JR003123",
+          "location": "6 Locations",
+          "raw_updated_at": "Posted 24 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003145",
+          "title": "Enterprise Architect",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Enterprise-Architect_JR003145",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 26 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR001304",
+          "title": "Electronic Hardware Integrated Circuit Engineer",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Electronic-Hardware-Integrated-Circuit-Engineer_JR001304",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 26 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR000964",
+          "title": "Principal Digital Electronics Engineer",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Clearfield-UT/Principal-Digital-Engineer_JR000964",
+          "location": "2 Locations",
+          "raw_updated_at": "Posted 26 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003165",
+          "title": "Senior Modeling and Simulation Engineer",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Senior-Modeling-and-Simulation-Engineer_JR003165",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 26 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003199",
+          "title": "Flight Software Engineer",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Lowell-MA/Flight-Software-Engineer_JR003199",
+          "location": "2 Locations",
+          "raw_updated_at": "Posted 26 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003198",
+          "title": "Flight Software Engineer",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Lowell-MA/Flight-Software-Engineer_JR003198",
+          "location": "2 Locations",
+          "raw_updated_at": "Posted 26 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003114",
+          "title": "Director of Education \u2013 Engineering",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Director-of-Education---Engineering_JR003114-1",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 27 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003174",
+          "title": "GNC System Architect",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/GNC-System-Architect_JR003174",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 28 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003127",
+          "title": "Space GNC Intern (Summer 2027)",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Houston-TX/Space-GNC-Intern--Summer-2027-_JR003127",
+          "location": "Houston, TX",
+          "raw_updated_at": "Posted 28 Days Ago",
+          "tags": [
+            "student-role"
+          ],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR002915",
+          "title": "Senior System Quality Engineer",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Senior-System-Quality-Engineer_JR002915",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 28 Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003191",
+          "title": "Flight Software Engineer",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Software-Flight-Engr-S-W-MTS2_JR003191",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 30+ Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003152",
+          "title": "Classified Systems Administrator 2",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Clearfield-UT/Classified-Systems-Administrator-2_JR003152",
+          "location": "Clearfield, UT",
+          "raw_updated_at": "Posted 30+ Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003181",
+          "title": "Simulation Engineering Intern (Summer 2027)",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 30+ Days Ago",
+          "tags": [
+            "student-role"
+          ],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003185",
+          "title": "Software App S/W Engr SMTS",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Software-App-S-W-Engr-SMTS_JR003185",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 30+ Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR002437",
+          "title": "Navigation and Advanced Sensing Research Engineer",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Navigation-and-Advanced-Sensing-Research-Engineer_JR002437",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 30+ Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003052",
+          "title": "Linux (RHEL) Classified Systems Administrator 2",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Linux--RHEL--Classified-Systems-Administrator-2_JR003052",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 30+ Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003142",
+          "title": "Sr. Supply Chain Specialist",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Sr-Supply-Chain-Specialist_JR003142",
+          "location": "5 Locations",
+          "raw_updated_at": "Posted 30+ Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003157",
+          "title": "Early Career Engineer, Draper Capstone Cohort (2026-2027)",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Early-Career-Engineer--Draper-Capstone-Cohort--2026-2027-_JR003157",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 30+ Days Ago",
+          "tags": [],
+          "first_seen": "2026-12-28"
+        }
+      ],
+      "removed": [
+        {
+          "board_id": "draper",
+          "posting_id": "JR001237",
+          "title": "Senior Optical Engineer",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Applied-Physicist-SMTS_JR001237",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 30+ Days Ago",
+          "tags": [],
+          "first_seen": "2026-07-17"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR001861",
+          "title": "Project Tech (Destructive Physical Analysis/Metrology )",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Project-Tech--Destructive-Physical-Analysis-Metrology--_JR001861",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 26 Days Ago",
+          "tags": [],
+          "first_seen": "2026-10-02"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR001900",
+          "title": "Senior Condensed Matter Physicist",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Senior-Condensed-Matter-Physicist_JR001900",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 30+ Days Ago",
+          "tags": [],
+          "first_seen": "2026-07-17"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR002059",
+          "title": "Electronics Hardware Design Engineer",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Electronics-Hardware-Design-Engineer_JR002059",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 30+ Days Ago",
+          "tags": [],
+          "first_seen": "2026-07-17"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR002179",
+          "title": "Senior Production Planner/Scheduler",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Scheduler-III-Master-Scheduler_JR002179-1",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 30+ Days Ago",
+          "tags": [],
+          "first_seen": "2026-09-02"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR002222",
+          "title": "Senior Industrial Engineer",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Senior-Industrial-Engineer_JR002222",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 30+ Days Ago",
+          "tags": [],
+          "first_seen": "2026-07-17"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR002238",
+          "title": "Principal Hardware Radiation Test Engineer",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Odon-IN/Hardware-Radiation-Test-Engineer_JR002238",
+          "location": "Odon, IN",
+          "raw_updated_at": "Posted 30+ Days Ago",
+          "tags": [],
+          "first_seen": "2026-07-17"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR002293",
+          "title": "Strategy Director",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Reston-VA/Principal-Director--Strategic-Implementation_JR002293",
+          "location": "Reston, VA",
+          "raw_updated_at": "Posted 3 Days Ago",
+          "tags": [],
+          "first_seen": "2026-11-12"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR002627",
+          "title": "Program Manager II-Production",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Program-Manager-II-Production_JR002627",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 30+ Days Ago",
+          "tags": [],
+          "first_seen": "2026-07-17"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR002714",
+          "title": "Program Manager II",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Reston-VA/Program-Manager-II_JR002714-1",
+          "location": "4 Locations",
+          "raw_updated_at": "Posted 5 Days Ago",
+          "tags": [],
+          "first_seen": "2026-11-02"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR002722",
+          "title": "Program Manager 1-Production",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Program-Manager-1-Production_JR002722",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 30+ Days Ago",
+          "tags": [],
+          "first_seen": "2026-08-03"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR002773",
+          "title": "GN&C Modeling, Simulation and Analysis Intern (Summer 2027)",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/GN-C-Modeling--Simulation-and-Analysis-Intern--Summer-2027-_JR002773-1",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 30+ Days Ago",
+          "tags": [
+            "student-role"
+          ],
+          "first_seen": "2026-09-29"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR002802",
+          "title": "Senior Mixed Signal Electronics Design Engineer",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Clearfield-UT/Senior-Mixed-Signal-Electronics-Design-Engineer_JR002802",
+          "location": "Clearfield, UT",
+          "raw_updated_at": "Posted 30+ Days Ago",
+          "tags": [],
+          "first_seen": "2026-08-15"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR002804",
+          "title": "Mixed Signal Electronic Design Engineer",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Mixed-Signal-Electronic-Design-Engineer_JR002804",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 30+ Days Ago",
+          "tags": [],
+          "first_seen": "2026-08-15"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR002829",
+          "title": "Director 1, Corporate Facility Security Officer",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Director-1--Corporate-Facility-Security-Officer_JR002829",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 30+ Days Ago",
+          "tags": [],
+          "first_seen": "2026-09-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR002830",
+          "title": "Operations Program Manager",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Operations-Program-Manager_JR002830",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 6 Days Ago",
+          "tags": [],
+          "first_seen": "2026-11-09"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR002838",
+          "title": "Program Security Manager",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Program-Security-Manager_JR002838",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 30+ Days Ago",
+          "tags": [],
+          "first_seen": "2026-09-01"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR002882",
+          "title": "Systems Engineering Co-Op (Spring 2027)",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Systems-Engineering-Co-Op--Spring-2027-_JR002882",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 9 Days Ago",
+          "tags": [
+            "student-role"
+          ],
+          "first_seen": "2026-09-12"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR002888",
+          "title": "Senior Digital ASIC Architect",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Senior-Digital-ASIC-Architect_JR002888",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 18 Days Ago",
+          "tags": [],
+          "first_seen": "2026-09-02"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR002890",
+          "title": "Senior Classified Systems Administrator",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Senior-Classified-Systems-Administrator_JR002890",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 18 Days Ago",
+          "tags": [],
+          "first_seen": "2026-09-21"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR002896",
+          "title": "Environmental Test Support Technician",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Environmental-Test-Support-Technician_JR002896-1",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 10 Days Ago",
+          "tags": [],
+          "first_seen": "2026-09-10"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR002907",
+          "title": "Mid-Level Full Stack Web Developer (MTS-2)",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Mid-Level-Full-Stack-Web-Developer--MTS-2-_JR002907",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 30+ Days Ago",
+          "tags": [],
+          "first_seen": "2026-09-14"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR002940",
+          "title": "Mechanical Engineering & System Packaging Co-Op (Spring 2027)",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Mechanical-Engineering---System-Packaging-Co-Op--Spring-2027-_JR002940",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 18 Days Ago",
+          "tags": [
+            "student-role"
+          ],
+          "first_seen": "2026-10-29"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR002941",
+          "title": "Electrical Engineering Co-Op (Spring 2027)",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Electrical-Engineering-Co-Op--Spring-2027-_JR002941",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 13 Days Ago",
+          "tags": [
+            "student-role"
+          ],
+          "first_seen": "2026-09-23"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR002944",
+          "title": "Digital Engineering\u202f\u2013\u202fRequirements Engineering Co-Op (Spring 2027)",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Lowell-MA/Digital-Engineering---Requirements-Engineering-Co-Op--Spring-2027-_JR002944",
+          "location": "3 Locations",
+          "raw_updated_at": "Posted 13 Days Ago",
+          "tags": [
+            "student-role"
+          ],
+          "first_seen": "2026-09-29"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR002947",
+          "title": "Program Security Manager",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Program-Security-Manager_JR002947",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 30+ Days Ago",
+          "tags": [],
+          "first_seen": "2026-10-09"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR002964",
+          "title": "Digital Engineering Developer",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Digital-Engineering-Developer_JR002964",
+          "location": "3 Locations",
+          "raw_updated_at": "Posted 30+ Days Ago",
+          "tags": [],
+          "first_seen": "2026-09-29"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR002973",
+          "title": "Integrated Circuits Intern (Summer 2027)",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Integrated-Circuits-Intern_JR002973",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 30+ Days Ago",
+          "tags": [
+            "student-role"
+          ],
+          "first_seen": "2026-10-09"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR002974",
+          "title": "Operating Systems and Embedded Software Development Co-Op (Spring 2027)",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Lowell-MA/Co-Op-Student-Engineering_JR002974",
+          "location": "2 Locations",
+          "raw_updated_at": "Posted 25 Days Ago",
+          "tags": [
+            "student-role"
+          ],
+          "first_seen": "2026-10-08"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR002978",
+          "title": "Supply Chain Risk Management, Sr.",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Supply-Chain-Risk-Management--Sr_JR002978-1",
+          "location": "5 Locations",
+          "raw_updated_at": "Posted 19 Days Ago",
+          "tags": [],
+          "first_seen": "2026-10-27"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR002982",
+          "title": "Supervisor - Device Packaging",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Supervisor---Device-Packaging_JR002982",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 18 Days Ago",
+          "tags": [],
+          "first_seen": "2026-10-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR002983",
+          "title": "Distinguished System Requirements Engineer",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Clearfield-UT/Distinguished-System-Requirements-Engineer_JR002983-1",
+          "location": "2 Locations",
+          "raw_updated_at": "Posted 25 Days Ago",
+          "tags": [],
+          "first_seen": "2026-10-21"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR002984",
+          "title": "P/T Custodian - 2nd shift",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/P-T-Custodian---2nd-shift_JR002984-1",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 11 Days Ago",
+          "tags": [],
+          "first_seen": "2026-11-04"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR002989",
+          "title": "Assembly Process Engineer 2",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/St-Petersburg-FL/Assembly-Process-Engineer-2_JR002989",
+          "location": "St. Petersburg, FL",
+          "raw_updated_at": "Posted 10 Days Ago",
+          "tags": [],
+          "first_seen": "2026-11-05"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003003",
+          "title": "Acoustic and Vibration Technologies Intern (Summer 2027)",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Acoustic-and-Vibration-Technologies-Intern--Summer-2027-_JR003003-1",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 13 Days Ago",
+          "tags": [
+            "student-role"
+          ],
+          "first_seen": "2026-10-14"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003013",
+          "title": "Integration and Test Engineer",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Integration-and-Test-Engineer_JR003013",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 13 Days Ago",
+          "tags": [],
+          "first_seen": "2026-10-13"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003017",
+          "title": "Billing & Collection Spec 1 - (entry level)",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Billing---Collection-Spec-1_JR003017",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 3 Days Ago",
+          "tags": [],
+          "first_seen": "2026-10-22"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003046",
+          "title": "IMU Development Program Manager",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/IMU-Development-Program-Manager_JR003046",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 11 Days Ago",
+          "tags": [],
+          "first_seen": "2026-10-22"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003047",
+          "title": "WAWF Administrator",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/WAWF-Administrator_JR003047-1",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 18 Days Ago",
+          "tags": [],
+          "first_seen": "2026-10-28"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003055",
+          "title": "Custodian P/T - 2nd shift",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Custodian-P-T---2nd-shift_JR003055-1",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 11 Days Ago",
+          "tags": [],
+          "first_seen": "2026-11-04"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003056",
+          "title": "Senior Integration and Test Engineer, Lab Operations",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Senior-Integration-and-Test-Engineer--Lab-Operations_JR003056",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 25 Days Ago",
+          "tags": [],
+          "first_seen": "2026-10-21"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003058",
+          "title": "Mission Assurance Group Leader",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Mission-Assurance-Group-Leader_JR003058",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 24 Days Ago",
+          "tags": [],
+          "first_seen": "2026-10-22"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003068",
+          "title": "Analog ASIC Group Leader",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Analog-ASIC-Group-Leader_JR003068",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 24 Days Ago",
+          "tags": [],
+          "first_seen": "2026-10-23"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003069",
+          "title": "Digital ASIC Group Leader",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Digital-ASIC-Group-Leader_JR003069",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 24 Days Ago",
+          "tags": [],
+          "first_seen": "2026-10-23"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003080",
+          "title": "Mechanical Designer",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Mechanical-Designer_JR003080",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 17 Days Ago",
+          "tags": [],
+          "first_seen": "2026-10-29"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003095",
+          "title": "Sensor Electrical Engineering Intern (Summer 2027)",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Sensor-Electrical-Engineering-Intern--Summer-2027-_JR003095",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 11 Days Ago",
+          "tags": [
+            "student-role"
+          ],
+          "first_seen": "2026-11-05"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003100",
+          "title": "Security Assistant 2",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Security-Assistant-2_JR003100",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 3 Days Ago",
+          "tags": [],
+          "first_seen": "2026-11-12"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003129",
+          "title": "GNC Systems Engineering Intern (Summer 2027)",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/GNC-Systems-Engineering-Intern--Summer-2027-_JR003129",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 9 Days Ago",
+          "tags": [
+            "student-role"
+          ],
+          "first_seen": "2026-11-06"
+        },
+        {
+          "board_id": "draper",
+          "posting_id": "JR003131",
+          "title": "GNC Systems Engineering Co-Op (Spring 2027)",
+          "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/GNC-Systems-Engineering-Co-Op--Spring-2027-_JR003131",
+          "location": "Cambridge, MA",
+          "raw_updated_at": "Posted 9 Days Ago",
+          "tags": [
+            "student-role"
+          ],
+          "first_seen": "2026-11-06"
+        }
+      ],
+      "changed": [
+        {
+          "previous": {
+            "board_id": "draper",
+            "posting_id": "JR003067",
+            "title": "Distinguished Space Systems Engineer",
+            "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Distinguished-Space-Systems-Engineer_JR003067",
+            "location": "Cambridge, MA",
+            "raw_updated_at": "Posted 13 Days Ago",
+            "tags": [],
+            "first_seen": "2026-11-02"
+          },
+          "current": {
+            "board_id": "draper",
+            "posting_id": "JR003067",
+            "title": "Principal Space Systems Engineer",
+            "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Distinguished-Space-Systems-Engineer_JR003067",
+            "location": "6 Locations",
+            "raw_updated_at": "Posted 6 Days Ago",
+            "tags": [],
+            "first_seen": "2026-11-02"
+          }
+        },
+        {
+          "previous": {
+            "board_id": "draper",
+            "posting_id": "JR002433",
+            "title": "Principal Systems Engineer-Space and Mission Critical Systems",
+            "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Principal-Systems-Engineer-Space-and-Mission-Critical-Systems_JR002433",
+            "location": "Cambridge, MA",
+            "raw_updated_at": "Posted 30+ Days Ago",
+            "tags": [],
+            "first_seen": "2026-07-17"
+          },
+          "current": {
+            "board_id": "draper",
+            "posting_id": "JR002433",
+            "title": "Principal Systems Engineer-Space and Mission Critical Systems",
+            "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Principal-Systems-Engineer-Space-and-Mission-Critical-Systems_JR002433",
+            "location": "6 Locations",
+            "raw_updated_at": "Posted 6 Days Ago",
+            "tags": [],
+            "first_seen": "2026-07-17"
+          }
+        },
+        {
+          "previous": {
+            "board_id": "draper",
+            "posting_id": "JR003086",
+            "title": "Software Flight Engr S/W MTS2",
+            "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Software-Flight-Engr-S-W-MTS2_JR003086",
+            "location": "Cambridge, MA",
+            "raw_updated_at": "Posted 10 Days Ago",
+            "tags": [],
+            "first_seen": "2026-11-05"
+          },
+          "current": {
+            "board_id": "draper",
+            "posting_id": "JR003086",
+            "title": "Flight Software Engineer",
+            "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Software-Flight-Engr-S-W-MTS2_JR003086",
+            "location": "Cambridge, MA",
+            "raw_updated_at": "Posted 13 Days Ago",
+            "tags": [],
+            "first_seen": "2026-11-05"
+          }
+        },
+        {
+          "previous": {
+            "board_id": "draper",
+            "posting_id": "JR001482",
+            "title": "System Analysis Engineer",
+            "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Senior-System-Safety-Engineer_JR001482",
+            "location": "2 Locations",
+            "raw_updated_at": "Posted 30+ Days Ago",
+            "tags": [],
+            "first_seen": "2026-07-17"
+          },
+          "current": {
+            "board_id": "draper",
+            "posting_id": "JR001482",
+            "title": "System Safety & Reliability Engineer",
+            "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Senior-System-Safety-Engineer_JR001482",
+            "location": "Cambridge, MA",
+            "raw_updated_at": "Posted 13 Days Ago",
+            "tags": [],
+            "first_seen": "2026-07-17"
+          }
+        },
+        {
+          "previous": {
+            "board_id": "draper",
+            "posting_id": "JR002954",
+            "title": "Classified Systems Administrator 2",
+            "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Classified-Systems-Administrator-2_JR002954",
+            "location": "Cambridge, MA",
+            "raw_updated_at": "Posted 18 Days Ago",
+            "tags": [],
+            "first_seen": "2026-09-30"
+          },
+          "current": {
+            "board_id": "draper",
+            "posting_id": "JR002954",
+            "title": "Sr. Classified Systems Administrator",
+            "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Classified-Systems-Administrator-2_JR002954",
+            "location": "Cambridge, MA",
+            "raw_updated_at": "Posted 14 Days Ago",
+            "tags": [],
+            "first_seen": "2026-09-30"
+          }
+        },
+        {
+          "previous": {
+            "board_id": "draper",
+            "posting_id": "JR002807",
+            "title": "Electronics Hardware Design Engineer",
+            "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Electronics-Hardware-Design-Engineer_JR002807",
+            "location": "Cambridge, MA",
+            "raw_updated_at": "Posted 30+ Days Ago",
+            "tags": [],
+            "first_seen": "2026-08-13"
+          },
+          "current": {
+            "board_id": "draper",
+            "posting_id": "JR002807",
+            "title": "Electronics Hardware Design Engineer",
+            "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Electronics-Hardware-Design-Engineer_JR002807",
+            "location": "2 Locations",
+            "raw_updated_at": "Posted 21 Days Ago",
+            "tags": [],
+            "first_seen": "2026-08-13"
+          }
+        },
+        {
+          "previous": {
+            "board_id": "draper",
+            "posting_id": "JR002803",
+            "title": "Senior Mixed Signal Electronics Design Engineer",
+            "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Senior-Mixed-Signal-Electronics-Design-Engineer_JR002803",
+            "location": "Cambridge, MA",
+            "raw_updated_at": "Posted 30+ Days Ago",
+            "tags": [],
+            "first_seen": "2026-08-15"
+          },
+          "current": {
+            "board_id": "draper",
+            "posting_id": "JR002803",
+            "title": "Senior Mixed Signal Electronics Design Engineer",
+            "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Senior-Mixed-Signal-Electronics-Design-Engineer_JR002803",
+            "location": "2 Locations",
+            "raw_updated_at": "Posted 26 Days Ago",
+            "tags": [],
+            "first_seen": "2026-08-15"
+          }
+        }
+      ],
+      "total_postings": 234
     },
     {
       "board_id": "merl",
@@ -95,11 +1856,11 @@
     }
   ],
   "summary": {
-    "added": 0,
-    "removed": 3,
-    "changed": 0,
-    "boards_ok": 7,
-    "boards_error": 1,
+    "added": 87,
+    "removed": 69,
+    "changed": 8,
+    "boards_ok": 8,
+    "boards_error": 0,
     "boards_skipped": 0
   }
 }
