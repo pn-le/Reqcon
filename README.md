@@ -86,14 +86,15 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 ---
 
 <!-- REQCON:START -->
-**Last scan:** 2026-12-28 15:17 EST · 8 boards · 87 new · 69 removed
+**Last scan:** 2026-12-29 12:31 EST · 8 boards · 31 new · 17 removed
 
-✅ Lila Sciences · ✅ BillionToOne · ✅ Anduril · ✅ Formlabs · ✅ STR · ✅ Draper · ✅ MERL (Mitsubishi Electric Research Labs) · ✅ Ubicept
+✅ Lila Sciences · ✅ BillionToOne · ✅ Anduril · ✅ Formlabs · ✅ STR · ⚠️ Draper · ✅ MERL (Mitsubishi Electric Research Labs) · ✅ Ubicept
 
 ### New this week
 
 | Company | Role | Location | First seen |
 |---|---|---|---|
+| 🎓 Formlabs | [Social Media Producer Intern (Summer 2027)](https://careers.formlabs.com/job/8517789/apply/?gh_jid=8517789) | Somerville, MA | 2026-12-29 |
 | 🎓 Draper | [Contracts Closeout Intern (Summer 2027)](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Contracts-Closeout-Intern--Summer-2027-_JR003269) | Cambridge, MA | 2026-12-28 |
 | 🎓 Draper | [Contracts Intern (Summer 2027)](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Contracts-Intern--Summer-2027-_JR003270) | Cambridge, MA | 2026-12-28 |
 | 🎓 Draper | [Cyber Effects Engineering Intern (Summer 2027)](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Cyber-Effects-Engineering-Intern--Summer-2027-_JR003189) | Cambridge, MA | 2026-12-28 |
@@ -107,28 +108,27 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 | 🎓 Draper | [UI/UX Design Intern (Summer 2027)](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/UI-UX-Design-Intern--Summer-2027-_JR003179-1) | Cambridge, MA | 2026-12-28 |
 | 🎓 MERL (Mitsubishi Electric Research Labs) | [MS0375: Internship - Optimal Design of Carbon Capture Processes](https://www.merl.com/employment/internship-openings#MS0375) | — | 2026-12-24 |
 | 🎓 MERL (Mitsubishi Electric Research Labs) | [MS0376: Internship - Modeling, Control, and Estimation for Low-Temperature Plasmas](https://www.merl.com/employment/internship-openings#MS0376) | — | 2026-12-24 |
-| 🎓 Formlabs | [Talent Brand Intern (Summer 2027) ](https://careers.formlabs.com/job/8488495/apply/?gh_jid=8488495) | Somerville, MA | 2026-12-22 |
-| Anduril | [Electrical Engineer, Manufacturing Test](https://boards.greenhouse.io/andurilindustries/jobs/5338823007?gh_jid=5338823007) | Fort Collins, Colorado, United States | 2026-12-28 |
-| Anduril | [Hardware Reliability Engineer, Radar Systems](https://boards.greenhouse.io/andurilindustries/jobs/5338817007?gh_jid=5338817007) | Fort Collins, Colorado, United States | 2026-12-28 |
-| Anduril | [Manager, Manufacturing Test Engineering, Electromagnetic Warfare](https://boards.greenhouse.io/andurilindustries/jobs/5338845007?gh_jid=5338845007) | Irvine, California, United States | 2026-12-28 |
-| Anduril | [Manager, RF Manufacturing Test Engineering](https://boards.greenhouse.io/andurilindustries/jobs/5338870007?gh_jid=5338870007) | Irvine, California, United States | 2026-12-28 |
-| Anduril | [NPI Quality Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5338515007?gh_jid=5338515007) | Fort Collins, Colorado, United States | 2026-12-28 |
-| Anduril | [RF Manufacturing Test Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5338833007?gh_jid=5338833007) | Fort Collins, Colorado, United States | 2026-12-28 |
-| Anduril | [Senior Electrical Engineer, Manufacturing Test](https://boards.greenhouse.io/andurilindustries/jobs/5338835007?gh_jid=5338835007) | Fort Collins, Colorado, United States | 2026-12-28 |
-| Anduril | [Senior Hardware Reliability Engineer, Radar Systems](https://boards.greenhouse.io/andurilindustries/jobs/5338816007?gh_jid=5338816007) | Fort Collins, Colorado, United States | 2026-12-28 |
-| Anduril | [Senior Manager, Hardware Test Engineering](https://boards.greenhouse.io/andurilindustries/jobs/5338866007?gh_jid=5338866007) | Irvine, California, United States | 2026-12-28 |
-| Anduril | [Senior Manager, Manufacturing Test Engineering, Electromagnetic Warfare](https://boards.greenhouse.io/andurilindustries/jobs/5338848007?gh_jid=5338848007) | Irvine, California, United States | 2026-12-28 |
-| Anduril | [Senior Manager, Production Test, Electromagnetic Warfare](https://boards.greenhouse.io/andurilindustries/jobs/5338858007?gh_jid=5338858007) | Irvine, California, United States | 2026-12-28 |
-| Anduril | [Senior Manager, RF Manufacturing Test Engineering](https://boards.greenhouse.io/andurilindustries/jobs/5338867007?gh_jid=5338867007) | Irvine, California, United States | 2026-12-28 |
-| Anduril | [Senior Manufacturing Engineer, Radar Systems](https://boards.greenhouse.io/andurilindustries/jobs/5338842007?gh_jid=5338842007) | Fort Collins, Colorado, United States | 2026-12-28 |
-| Anduril | [Senior Manufacturing Test Engineer, Radar Systems](https://boards.greenhouse.io/andurilindustries/jobs/5338841007?gh_jid=5338841007) | Fort Collins, Colorado, United States | 2026-12-28 |
-| Anduril | [Senior NPI Quality Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5338525007?gh_jid=5338525007) | Fort Collins, Colorado, United States | 2026-12-28 |
-| Anduril | [Senior Quality Engineer, Radar Systems](https://boards.greenhouse.io/andurilindustries/jobs/5338523007?gh_jid=5338523007) | Fort Collins, Colorado, United States | 2026-12-28 |
+| Anduril | [Failure Analysis & Supplier Quality Engineer (Electronics/PCBA)](https://boards.greenhouse.io/andurilindustries/jobs/5338907007?gh_jid=5338907007) | Fort Collins, Colorado, United States | 2026-12-29 |
+| Anduril | [Production Software Engineer, Radar Systems](https://boards.greenhouse.io/andurilindustries/jobs/5338885007?gh_jid=5338885007) | Fort Collins, Colorado, United States | 2026-12-29 |
+| Anduril | [Quality Engineer, Radar Systems](https://boards.greenhouse.io/andurilindustries/jobs/5338890007?gh_jid=5338890007) | Fort Collins, Colorado, United States | 2026-12-29 |
+| Anduril | [Quality Systems Engineer, Radar Systems](https://boards.greenhouse.io/andurilindustries/jobs/5338895007?gh_jid=5338895007) | Fort Collins, Colorado, United States | 2026-12-29 |
+| Anduril | [Senior Failure Analysis & Supplier Quality Engineer (Electronics/PCBA)](https://boards.greenhouse.io/andurilindustries/jobs/5338915007?gh_jid=5338915007) | Fort Collins, Colorado, United States | 2026-12-29 |
+| Anduril | [Senior Production Software Engineer, Radar Systems](https://boards.greenhouse.io/andurilindustries/jobs/5338886007?gh_jid=5338886007) | Fort Collins, Colorado, United States | 2026-12-29 |
+| Anduril | [Senior Quality Systems Engineer, Radar Systems](https://boards.greenhouse.io/andurilindustries/jobs/5338897007?gh_jid=5338897007) | Fort Collins, Colorado, United States | 2026-12-29 |
+| Anduril | [Software Production Engineer, Radar Systems](https://boards.greenhouse.io/andurilindustries/jobs/5338887007?gh_jid=5338887007) | Fort Collins, Colorado, United States | 2026-12-29 |
+| Formlabs | [Head of Hardware Product - SLS](https://careers.formlabs.com/job/8517946/apply/?gh_jid=8517946) | Somerville, MA | 2026-12-29 |
+| STR | [Copy of Senior Embedded Software Engineer (Clearance Required)](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4739079006) | Dayton, OH | 2026-12-29 |
+| STR | [Lead RF Integration and Test Engineer](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4738891006) | Atlanta, GA | 2026-12-29 |
+| STR | [Network Administrator](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4739112006) | Woburn, MA | 2026-12-29 |
+| STR | [Principal Embedded Software Architect ](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4738930006) | Arlington, VA | 2026-12-29 |
+| STR | [Principal Embedded Software Architect ](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4739072006) | Atlanta, GA | 2026-12-29 |
+| STR | [Principal Embedded Software Architect ](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4739073006) | Dayton, OH | 2026-12-29 |
+| STR | [Principal Embedded Software Architect ](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4739074006) | Melbourne, FL | 2026-12-29 |
 
-…and 187 more — see the [latest digest](reports/reqcon-2026-12-28.md).
+…and 174 more — see the [latest digest](reports/reqcon-2026-12-29.md).
 
 <details>
-<summary>All tracked postings (3548)</summary>
+<summary>All tracked postings (3562)</summary>
 
 **Lila Sciences** (88)
 - 🎓 [Co-op, Mechatronics Engineer](https://job-boards.greenhouse.io/lilasciences/jobs/4465068009) — Cambridge, MA USA
@@ -296,7 +296,7 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 - [Strategic Account Manager](https://job-boards.greenhouse.io/billiontoone/jobs/4766076005) — Denver, CO
 - [User Research and Insights Manager](https://job-boards.greenhouse.io/billiontoone/jobs/4766710005) — Menlo Park, CA
 
-**Anduril** (2648)
+**Anduril** (2641)
 - 🎓 [2027 Brand Marketing Intern](https://boards.greenhouse.io/andurilindustries/jobs/5261731007?gh_jid=5261731007) — Costa Mesa, California, United States
 - 🎓 [2027 Business Operations Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5271672007?gh_jid=5271672007) — Ashville, Ohio, United States; Costa Mesa, California, United States
 - 🎓 [2027 Business Operations Intern - Connected Warfare](https://boards.greenhouse.io/andurilindustries/jobs/5271826007?gh_jid=5271826007) — Costa Mesa, California, United States; Seattle, Washington, United States; Washington, District of Columbia, United States
@@ -356,7 +356,7 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 - [ Senior HRIS Analyst](https://boards.greenhouse.io/andurilindustries/jobs/5320972007?gh_jid=5320972007) — Seattle, Washington, United States
 - [ Senior Reliability Engineer, Intelligence Systems](https://boards.greenhouse.io/andurilindustries/jobs/5268453007?gh_jid=5268453007) — Reston, Virginia, United States
 - [ Senior Supplier Quality Engineer, Composites](https://boards.greenhouse.io/andurilindustries/jobs/5134865007?gh_jid=5134865007) — Costa Mesa, California, United States
-- [ Senior Technical Recruiter, Contractor Mission Systems](https://boards.greenhouse.io/andurilindustries/jobs/5014749007?gh_jid=5014749007) — Boulder, Colorado, United States; Waltham, Massachusetts, United States
+- [ Senior Technical Recruiter, Contractor Mission Systems](https://boards.greenhouse.io/andurilindustries/jobs/5014749007?gh_jid=5014749007) — Waltham, Massachusetts, United States
 - [ Software Engineer, Discovery](https://boards.greenhouse.io/andurilindustries/jobs/5242907007?gh_jid=5242907007) — Boston, Massachusetts, United States; Costa Mesa, California, United States; Washington, District of Columbia, United States
 - [ Software Engineering Manager (ArsenalOS Deployment)](https://boards.greenhouse.io/andurilindustries/jobs/5291774007?gh_jid=5291774007) — Santa Ana, California, United States
 - [ VP Production, Connected Warfare](https://boards.greenhouse.io/andurilindustries/jobs/5173257007?gh_jid=5173257007) — Costa Mesa, California, United States
@@ -536,7 +536,7 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 - [Cost Value Engineer, Secure Communications & Space (Active Clearance)](https://boards.greenhouse.io/andurilindustries/jobs/5029726007?gh_jid=5029726007) — Costa Mesa, California, United States
 - [cUAS Hardware Lead, Omen](https://boards.greenhouse.io/andurilindustries/jobs/5239420007?gh_jid=5239420007) — Costa Mesa, California, United States
 
-_…truncated at 400 rows (3548 total)._
+_…truncated at 400 rows (3562 total)._
 
 </details>
 <!-- REQCON:END -->
