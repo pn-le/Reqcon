@@ -86,7 +86,7 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 ---
 
 <!-- REQCON:START -->
-**Last scan:** 2026-12-31 12:29 EST · 8 boards · 1 new · 3 removed
+**Last scan:** 2027-01-01 12:42 EST · 8 boards · 1 new · 0 removed
 
 ✅ Lila Sciences · ✅ BillionToOne · ✅ Anduril · ✅ Formlabs · ✅ STR · ⚠️ Draper · ✅ MERL (Mitsubishi Electric Research Labs) · ✅ Ubicept
 
@@ -106,6 +106,7 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 | 🎓 Draper | [Systems Concepts and Design Intern (Summer 2027)](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Systems-Concepts-and-Design-Intern--Summer-2027-_JR003219) | Cambridge, MA | 2026-12-28 |
 | 🎓 Draper | [Systems Integration & Test Intern (Summer 2027)](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Systems-Integration---Test-Intern--Summer-2027-_JR003156) | Cambridge, MA | 2026-12-28 |
 | 🎓 Draper | [UI/UX Design Intern (Summer 2027)](https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/UI-UX-Design-Intern--Summer-2027-_JR003179-1) | Cambridge, MA | 2026-12-28 |
+| Anduril | [Senior Product Quality Engineer - Barracuda](https://boards.greenhouse.io/andurilindustries/jobs/5341663007?gh_jid=5341663007) | Ashville, Ohio, United States | 2027-01-01 |
 | MERL (Mitsubishi Electric Research Labs) | [EA0377: quantum technology](https://www.merl.com/employment/internship-openings#EA0377) | — | 2026-12-31 |
 | Anduril | [DevOps Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5340398007?gh_jid=5340398007) | Fort Collins, Colorado, United States | 2026-12-30 |
 | Anduril | [DevOps Engineer, Radar](https://boards.greenhouse.io/andurilindustries/jobs/5340397007?gh_jid=5340397007) | Fort Collins, Colorado, United States | 2026-12-30 |
@@ -123,12 +124,11 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 | Anduril | [Senior Product Security Engineer ](https://boards.greenhouse.io/andurilindustries/jobs/5340391007?gh_jid=5340391007) | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | 2026-12-30 |
 | Anduril | [Senior Radar Engineer- Software/Algorithms](https://boards.greenhouse.io/andurilindustries/jobs/5340383007?gh_jid=5340383007) | Fort Collins, Colorado, United States | 2026-12-30 |
 | Anduril | [Senior Software Engineer, Radar](https://boards.greenhouse.io/andurilindustries/jobs/5323616007?gh_jid=5323616007) | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | 2026-12-30 |
-| Anduril | [Senior Systems Security Engineer ](https://boards.greenhouse.io/andurilindustries/jobs/5340393007?gh_jid=5340393007) | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | 2026-12-30 |
 
-…and 112 more — see the [latest digest](reports/reqcon-2026-12-31.md).
+…and 112 more — see the [latest digest](reports/reqcon-2027-01-01.md).
 
 <details>
-<summary>All tracked postings (3557)</summary>
+<summary>All tracked postings (3558)</summary>
 
 **Lila Sciences** (88)
 - 🎓 [Co-op, Mechatronics Engineer](https://job-boards.greenhouse.io/lilasciences/jobs/4465068009) — Cambridge, MA USA
@@ -298,7 +298,7 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 - [Translational Research Scientist, Oncology](https://job-boards.greenhouse.io/billiontoone/jobs/4596410005) — Menlo Park, CA
 - [User Research and Insights Manager](https://job-boards.greenhouse.io/billiontoone/jobs/4766710005) — Menlo Park, CA
 
-**Anduril** (2637)
+**Anduril** (2638)
 - 🎓 [2027 Brand Marketing Intern](https://boards.greenhouse.io/andurilindustries/jobs/5261731007?gh_jid=5261731007) — Costa Mesa, California, United States
 - 🎓 [2027 Business Operations Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5271672007?gh_jid=5271672007) — Ashville, Ohio, United States; Costa Mesa, California, United States
 - 🎓 [2027 Business Operations Intern - Connected Warfare](https://boards.greenhouse.io/andurilindustries/jobs/5271826007?gh_jid=5271826007) — Costa Mesa, California, United States; Seattle, Washington, United States; Washington, District of Columbia, United States
@@ -536,7 +536,7 @@ Tip: before writing selectors, check whether the site embeds Greenhouse/Workday 
 - [Cooler Integration Technician](https://boards.greenhouse.io/andurilindustries/jobs/5328871007?gh_jid=5328871007) — Hudson, New Hampshire, United States
 - [Core Technology Operations Lead](https://boards.greenhouse.io/andurilindustries/jobs/5320914007?gh_jid=5320914007) — Costa Mesa, California, United States
 
-_…truncated at 400 rows (3557 total)._
+_…truncated at 400 rows (3558 total)._
 
 </details>
 <!-- REQCON:END -->
